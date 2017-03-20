@@ -79,16 +79,10 @@ ingressos
 * Relatório → Data de emissão
 * Cadastrar-se colocar o "Repetir a senha"
 
-### **[Diagrama de Classes](http://187.7.106.14:7963/dralnum/cine-asgard/wikis/DiagramaDeClasses)**
-![Diagrama de Classe](http://187.7.106.14:7963/uploads/dralnum/cine-asgard/d719c47298/Diagrama_de_Classe_Final.png)
+### 
 
-### **[Diagrama ER](http://187.7.106.14:7963/dralnum/cine-asgard/wikis/DiagramaER)**
-![Diagrama ER](http://187.7.106.14:7963/uploads/dralnum/cine-asgard/f73c7a40aa/chrome_2016-12-07_17-49-15.png)
+###
 
-### ***[Layout](http://187.7.106.14:7963/dralnum/cine-asgard/wikis/Layout)***
-![Layout - Home](http://187.7.106.14:7963/uploads/dralnum/cine-asgard/a6d8932202/Layout_-_Home.png)
-
-### **[Diagrama de Casos de Uso](http://187.7.106.14:7963/dralnum/cine-asgard/wikis/DiagramaDeCasoDeUso)**
 
 ### **Cronograma**
 A seguir será apresentado o cronograma do trabalho.
