@@ -4,9 +4,9 @@
 ### **Sistema gerenciador de agências, produtoras e frelancers**
 
 #### **Curso:** Análise e Desenvolvimento de Sistemas 
-#### **[Discentes](http://187.7.106.14:7963/dralnum/cine-asgard/wikis/Equipe):** Jonathan Lopes(Back-end)
+#### **Discentes Jonathan Lopes
 #### **Orientador:** Prof. Me. Ângelo da Luz
-#### **E-mails**: jthan.lopes@gmail.com 
+#### **E-mail**: jthan.lopes@gmail.com 
 ______
 
 ### **Motivação / Justificativa**
@@ -79,7 +79,7 @@ ingressos
 * Relatório → Data de emissão
 * Cadastrar-se colocar o "Repetir a senha"
 
-### 
+### ![logo](https://drive.google.com/file/d/0B2pmSM_8FklEeUkzeFVlQkladDA/view?usp=sharing)
 
 ###
 
