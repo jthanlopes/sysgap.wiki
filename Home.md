@@ -88,16 +88,12 @@ ingressos
 A seguir será apresentado o cronograma do trabalho.
 _______
 
-
-               | Janeiro | Fevereiro | Março | Abril | Maio
------------- | ------------- | ------------- | ------------- | ------------- | -------------
-Elaborar ideias para o projeto | X | X | X |  | 
-Definir tecnologias que serão utilizadas | X | X | X  | X | 
-Estudar tecnologias que serão utilizadas | X | X | X  | X | 
-Organizar wiki do projeto | X | X | X |  | 
-
-
-
+Alimentos | Janeiro  | Fevereiro
+--------- | -------- |-----------
+  Arroz   |     X    |    X
+  Feijão  |     X    |    X
+  Batata  |     X    |    X
+ Macarrão |     X    |    X
 
 
 Legenda:
