@@ -4,9 +4,9 @@
 ### **Sistema gerenciador de agências, produtoras e frelancers**
 
 #### **Curso:** Análise e Desenvolvimento de Sistemas 
-#### **Discentes Jonathan Lopes
+#### **Discentes:** Jonathan Lopes
 #### **Orientador:** Prof. Me. Ângelo da Luz
-#### **E-mail**: jthan.lopes@gmail.com 
+#### **E-mail:** jthan.lopes@gmail.com 
 ______
 
 ### **Motivação / Justificativa**
