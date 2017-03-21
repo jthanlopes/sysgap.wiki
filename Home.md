@@ -88,21 +88,14 @@ ingressos
 A seguir será apresentado o cronograma do trabalho.
 _______
 
+
                | Janeiro | Fevereiro | Março | Abril | Maio
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------
 Elaborar ideias para o projeto | X | X | X |  | 
 Definir tecnologias que serão utilizadas | X | X | X  | X | 
 Estudar tecnologias que serão utilizadas | X | X | X  | X | 
 Organizar wiki do projeto | X | X | X |  | 
-Leventar Requisitos do sistema | X | X |  |  | 
-Modelar os diagramas do sistema | X | X | X |  | 
-Modelar o *Layout* do sistema |  | X | X |  | 
-Implementar o CRUD do sistema |  | X | X |  | 
-Testar o CRUD |  | X | X |  | 
-Organizar a WIKI | X | X | X | X | X
-Desenvolver o Sistema |  | O | O | O | 
-Testar o Sistema |  |  | O | O | 
-Corrigir *Bugs* do Sistema |  |  |  | O | O
+
 
 
 
