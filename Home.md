@@ -79,10 +79,8 @@ ingressos
 * Relatório → Data de emissão
 * Cadastrar-se colocar o "Repetir a senha"
 
-### ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
-
-###
-
+### Organograma de ideias
+![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
 ### **Cronograma**
 A seguir será apresentado o cronograma do trabalho.
