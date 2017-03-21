@@ -79,7 +79,7 @@ ingressos
 * Relatório → Data de emissão
 * Cadastrar-se colocar o "Repetir a senha"
 
-### ![logo](https://drive.google.com/file/d/0B2pmSM_8FklEeUkzeFVlQkladDA/view?usp=sharing)
+### ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
 ###
 
