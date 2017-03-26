@@ -4,16 +4,16 @@
 ### **Sistema gerenciador de agências, produtoras e frelancers**
 
 #### **Curso:** Análise e Desenvolvimento de Sistemas 
-#### **Discentes:** Jonathan Lopes
-#### **Orientador:** Prof. Me. Ângelo da Luz
-#### **E-mail:** jthan.lopes@gmail.com 
+#### **Discente:** Jonathan Lopes
+#### **E-mail:** jthan.lopes@gmail.com
+#### **Orientador:** Prof. Me. Ângelo da Luz 
 ______
 
 ### **Motivação / Justificativa**
-Após ampla pesquisa encontrei diversos sites para cadastro e busca de freelancers, porém não encontrei nenhum que seja voltado especificamente para agências e produtoras, o que mostra um nicho de mercado com muitas possibilidades. Outros problemas encontrados e que serão melhorados no meu sistema são os filtros de pesquisa que costumam ser limitados ou imprecisos e o sistema de avaliação que costuma ser único (não têm um diferencial para empresas) e extremamente simples.
+Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de freelancers, porém não foram encontrados sistemas que cadastrem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outros problemas encontrados e que serão melhorados com o novo sistema são os filtros de pesquisa que costumam ser limitados ou imprecisos e o sistema de avaliação que costuma ser único (não têm um diferencial para empresas) e extremamente simples.
 
 ### **Objetivo Geral**
-Pesquisar, discutir e implementar uma aplicação web/rede social para cadastro de agências, produtoras e freelancers. O objetivo principal da aplicação é facilitar a comunicação entre esses três meios e oferecer recursos avançados de pesquisa, onde as agências podem pesquisar produtoras e freelancers a partir de avaliações feitas por outras agências, contendo recursos avançados de filtro, como por exemplo: categoria, subcategoria, estado, nota, cnpj, freelancer ou produtora, recomendações, tecnologia específica. Conterá também um sistema de avaliação/indicação de produtoras e freelancers, onde existirá uma avaliação pública e uma avaliação mais completa que só poderá ser visualizada pelas agências, ou somente pelas produtoras e freelancers.
+Pesquisar, discutir e implementar uma aplicação web para cadastro de agências, produtoras e freelancers. O objetivo principal é facilitar a comunicação entre esses três meios e oferecer recursos avançados de pesquisa, onde as agências podem pesquisar produtoras e freelancers a partir de avaliações feitas por outras agências, contendo recursos avançados de filtro, como por exemplo: categoria, subcategoria, estado, nota, cnpj, freelancer ou produtora, recomendações, tecnologia específica. Conterá também um sistema de avaliação/indicação de produtoras e freelancers, onde existirá uma avaliação pública e uma avaliação mais completa que só poderá ser visualizada pelas agências, ou somente pelas produtoras e freelancers.
 
 ### **Objetivos Específicos** 
 A seguir serão apresentados os objetivos específicos do trabalho.
@@ -30,54 +30,23 @@ As técnicas usadas no levantamento de requisitos foram:
 * Análise de sistemas existentes.
 
 ### **Requisitos Funcionais**
-* [RF 001] CRUD de filmes
-* [RF 002] CRUD de sessões
-* [RF 003] CRUD de horários
-* [RF 004] CRUD de salas
-* [RF 005] CRUD de usuários - administradores, funcionários e clientes
-* [RF 006] CRUD de promoções
-* [RF 007] Venda de ingressos
-* [RF 008] Relatório de vendas de ingressos
-* [RF 009] Relatório de clientes cadastrados
-* [RF 010] Relatório listando todos os funcionários cadastrados
-* [RF 011] Relatório de sessões/filmes em cartaz
+* [RF001] - CRUD de agências;
+* [RF002] - CRUD de produtoras;
+* [RF003] - CRUD de freelancers;
+* [RF004] - Avaliação simplificada;
+* [RF005] - Avaliação completa;
+* [RF006] - Terá um sistema de pesquisa para as agências e produtoras com filtros do tipo: categoria, subcategoria, estado, nota, cnpj, freelancer ou produtora, recomendações, tecnologia específica.
+* [RF007] - Cadastro de jobs;
+* [RF008] - Criação de equipes de freelancers para jobs;
+* [RF009] -  Board de jobs em aberto;
+* [RF010] - Notificação de jobs no perfil;
 
 ### **Requisitos Não Funcionais**
-* [RNF 001] O sistema deverá ser desenvolvido em linguagem PHP e também utilizar o
-*framework* CodeIgniter
-* [RNF 002] O sistema deve ter um filtro de permissão em todas as páginas do sistema
-* [RNF 003] O sistema deverá possui um *design* responsivo
-* [RNF 004] Todos os usuários do sistema terão suas senhas salvas criptografadas no banco de dados
-* [RNF 005] Os dados salvos no banco de dados do sistema como filmes, funcionários, salas,
-horários, programação e sessões poderão ser alterados e excluídos pelo administrador
-* [RNF 006] O sistema deve respeitar todos os direitos reservados de outras empresas
-* [RNF 007] Todo o sistema deve respeitar as políticas e procedimentos corporativos da empresa
-* [RNF 008] O sistema deverá conter um sistema de pontos para posteriormente ser trocado
-em promoções
-* [RNF 009] Envio de e­mail para o cliente no ato de cadastro ou compra de ingressos
-* [RNF 010] O sistema deve permitir a baixa automática de lugares na sala quando for vendido
-ingressos
-* [RNF 011] O sistema deve enviar um link de recuperação de senha para o email do cliente
-* [RNF 012] O sistema deve bloquear o acesso após 3 erros de digitação da senha
-
-### **Considerações da Banca**
-* Texto impessoal
-* Itálico em palavras em inglês
-* Abranger … (funcionalidades) o que quer dizer? 
-* Retirar ou revisar a pontuação das funcionalidades 
-* Cronograma, detalhar melhor e mostrar legenda
-* Como é a divisão do grupo? Funcionamento?
-* Rever pontuação da wiki
-* Criar cronograma dentro da própria wiki
-* Queria ter visto ou ER ou Diagrama de Classes
-* Cadê a modelagem do ER e Classes que está no cronograma?
-* *issues*, *milestone*, *branchs*…
-* Como será a compra?
-* Integração com redes sociais e utilização das redes sociais
-* Vocês têm contato com a administração do cinema?
-* Cliente → O que são os pontos?
-* Relatório → Data de emissão
-* Cadastrar-se colocar o "Repetir a senha"
+* [RNF001] - Login com redes sociais;
+* [RNF002] - A avaliação simplificada será do tipo “estrela”;
+* [RNF003] - O sistema web será desenvolvido com MeteorJS;
+* [RNF004] - O sistema deve classificar os jobs conforme a experiência da produtora ou freelancer;
+* [RNF005] - Será responsivo;
 
 ### Organograma de ideias
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
