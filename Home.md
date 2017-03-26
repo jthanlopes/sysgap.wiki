@@ -56,6 +56,14 @@ As técnicas usadas no levantamento de requisitos foram:
 * Client - Spacebars
 * Dev/build tools - Meteor
 
+### **Funcionamento do sistema de avaliação**
+
+A aplicação contará com dois sistemas de avaliação, ambos funcionarão com avaliação em “estrela”, o público será como uma avaliação geral, e o outro sistema vai ser exibido conforme a categoria (agência, produtora ou freelancers) e vai contar com mais pontos de avaliação e uma área para avaliação descritiva.
+
+**Avaliação feita pelas agências e produtoras:** pontualidade, conhecimentos, trabalho em equipe, você recomendaria esse freela?
+
+**Avaliação feita pelos freelancers:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
+
 ### Organograma de ideias
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
