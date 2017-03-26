@@ -1,7 +1,7 @@
 ![logo](http://187.7.106.14:7963/uploads/Gruppelli/engenharia-de-software-iii-roteiros/0cc82b6032/logo.jpg)
 
 # **SysGAP**
-### **Sistema gerenciador de agências, produtoras e frelancers**
+### **Sistema gerenciador de agências, produtoras e freelancers**
 
 #### **Curso:** Tecnólogo em Análise e Desenvolvimento de Sistemas 
 #### **Discente:** Jonathan Lopes dos Santos
