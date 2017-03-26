@@ -52,7 +52,7 @@ O projeto possui os seguintes requisitos não funcionais:
 
 ### **Tecnologías que serão utilizadas**
 
-* MeteorJS (framework open-source e full-stack)
+MeteorJS (framework open-source e full-stack)
  * Server - NodeJS
  * Database - Mongo
  * Client - VueJS
