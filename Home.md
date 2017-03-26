@@ -48,6 +48,14 @@ As técnicas usadas no levantamento de requisitos foram:
 * [RNF004] - O sistema deve classificar os jobs conforme a experiência da produtora ou freelancer;
 * [RNF005] - Será responsivo;
 
+### **Tecnologías que serão utilizadas**
+
+* MeteorJS (framework open-source  e full-stack)
+* Server - NodeJS
+* Database - Mongo
+* Client - Spacebars
+* Dev/build tools - Meteor
+
 ### Organograma de ideias
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
