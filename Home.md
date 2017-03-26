@@ -73,7 +73,7 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 A seguir será apresentado o cronograma do trabalho.
 _______
 
- | Janeiro  | Fevereiro | Março | Abril |
+          | Janeiro  | Fevereiro | Março | Abril |
 --------- | -------- |-----------|------ |-------|
  Elaborar ideias para o projeto   |     X    |    X      |       |       |
  Definir tecnologias que serão utilizadas  |     X    |    X      |       |       |
