@@ -3,10 +3,10 @@
 # **SGAPF**
 ### **Sistema gerenciador de agências, produtoras e frelancers**
 
-#### **Curso:** Análise e Desenvolvimento de Sistemas 
-#### **Discente:** Jonathan Lopes
+#### **Curso:** Tecnólogo em Análise e Desenvolvimento de Sistemas 
+#### **Discente:** Jonathan Lopes dos Santos
 #### **E-mail:** jthan.lopes@gmail.com
-#### **Orientador:** Prof. Me. Ângelo da Luz 
+#### **Orientador:** Prof. Me. Ângelo Luz 
 ______
 
 ### **Motivação / Justificativa**
@@ -55,24 +55,18 @@ As técnicas usadas no levantamento de requisitos foram:
 A seguir será apresentado o cronograma do trabalho.
 _______
 
-Alimentos | Janeiro  | Fevereiro
---------- | -------- |-----------
-  Arroz   |     X    |    X
-  Feijão  |     X    |    X
-  Batata  |     X    |    X
- Macarrão |     X    |    X
+Alimentos | Janeiro  | Fevereiro | Março | Abril |
+--------- | -------- |-----------|------ |-------|
+ Elaborar ideias para o projeto   |     X    |    X      |       |       |
+ Definir tecnologias que serão utilizadas  |     X    |    X      |       |       |
+ Estudar tecnologias que serão utilizadas  |     X    |    X      |       |       |
+ Organizar wiki do projeto |     X    |    X      |       |       |
 
 
 Legenda:
 * - :  Em Espera 
 * O : Em Andamento 
 * X : Concluído 
-
-
-### **Conclusões**
-
-### **Trabalhos Futuros**
-
 
 
 
