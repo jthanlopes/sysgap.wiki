@@ -40,7 +40,7 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF007] - Cadastro de jobs;
 * [RF008] - Criação de equipes de freelancers para jobs;
 * [RF009] -  Board de jobs em aberto;
-* [RF010] - Notificação de jobs no perfil;
+* [RF010] - Notificação de jobs no perfil.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
@@ -48,7 +48,7 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
 * [RNF003] - O sistema web será desenvolvido com MeteorJS;
 * [RNF004] - O sistema deve classificar os jobs conforme a experiência da produtora ou freelancer;
-* [RNF005] - Será responsivo;
+* [RNF005] - Será responsivo.
 
 ### **Tecnologías que serão utilizadas**
 
