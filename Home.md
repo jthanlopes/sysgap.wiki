@@ -30,6 +30,7 @@ As técnicas usadas no levantamento de requisitos foram:
 * Análise de sistemas existentes.
 
 ### **Requisitos Funcionais**
+O projeto possui os seguintes requisitos funcionais:
 * [RF001] - CRUD de agências;
 * [RF002] - CRUD de produtoras;
 * [RF003] - CRUD de freelancers;
@@ -42,6 +43,7 @@ As técnicas usadas no levantamento de requisitos foram:
 * [RF010] - Notificação de jobs no perfil;
 
 ### **Requisitos Não Funcionais**
+O projeto possui os seguintes requisitos não funcionais:
 * [RNF001] - Login com redes sociais;
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
 * [RNF003] - O sistema web será desenvolvido com MeteorJS;
