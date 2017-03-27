@@ -69,7 +69,7 @@ A aplicação contará com dois sistemas de avaliação, ambos funcionarão com 
 
 **Avaliação feita pelas agências e produtoras:** pontualidade, conhecimentos, trabalho em equipe, você recomendaria esse freela?
 
-**Avaliação feita pelos freelancers:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
+**Avaliação feita pelos _freelancers_:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
 
 ### Organograma de ideias
 Foi utilizado o site mindmeister.com para representar as principais ideias do projeto.
