@@ -40,10 +40,10 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF005] - Avaliação simplificada;
 * [RF006] - Avaliação completa;
 * [RF007] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
-* [RF008] - Cadastro de _jobs_ feito por produtoras e agências;
-* [RF009] - Criação de equipes de _freelancers_ para _jobs_;
+* [RF008] - Cadastro de _jobs_;
+* [RF009] - Criação de equipes de _freelancers_;
 * [RF010] - _Board_ de _jobs_ em aberto;
-* [RF011] - Notificação de novos _jobs_ no perfil.
+* [RF011] - Notificação de novos _jobs_ no perfil;
 * [RF012] - Cadastro de portfólio.
 
 ### **Requisitos Não Funcionais**
