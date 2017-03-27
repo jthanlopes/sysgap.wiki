@@ -34,13 +34,14 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF001] - CRUD de agências;
 * [RF002] - CRUD de produtoras;
 * [RF003] - CRUD de freelancers;
-* [RF004] - Avaliação simplificada;
-* [RF005] - Avaliação completa;
-* [RF006] - Terá um sistema de pesquisa para as agências e produtoras com filtros do tipo: categoria, subcategoria, estado, nota, cnpj, freelancer ou produtora, recomendações, tecnologia específica.
-* [RF007] - Cadastro de jobs;
-* [RF008] - Criação de equipes de freelancers para jobs;
-* [RF009] -  Board de jobs em aberto;
-* [RF010] - Notificação de jobs no perfil.
+* [RF004] - CRUD de administradores;
+* [RF005] - Avaliação simplificada;
+* [RF006] - Avaliação completa;
+* [RF007] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, freelancer ou produtora, recomendações, tecnologia específica.
+* [RF008] - Cadastro de jobs feito por produtoras e agências;
+* [RF009] - Criação de equipes de freelancers para jobs;
+* [RF010] - Board de jobs em aberto;
+* [RF011] - Notificação de novos jobs no perfil.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
@@ -48,14 +49,17 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
 * [RNF003] - O sistema web será desenvolvido com MeteorJS;
 * [RNF004] - O sistema deve classificar os jobs conforme a experiência da produtora ou freelancer;
-* [RNF005] - Será responsivo.
+* [RNF005] - Será responsivo;
+* [RNF006] - Criptografia com bcrypt;
+* [RNF007] - Confirmação de cadastro via email;
+* [RNF008] - Recuperação de senha por email;
 
 ### **Tecnologías que serão utilizadas**
 
 MeteorJS (framework open-source e full-stack)
  * Server - NodeJS
  * Database - Mongo
- * Client - VueJS
+ * Client - VueJS ou ReactJS
 
 ### **Funcionamento do sistema de avaliação**
 
@@ -73,12 +77,13 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 A seguir será apresentado o cronograma do trabalho.
 _______
 
-Atividades  | Janeiro  | Fevereiro | Março | Abril |
------------ | -------- |-----------|------ |-------|
- Elaborar ideias para o projeto   |     X    |    X      |       |       |
- Definir tecnologias que serão utilizadas  |     X    |    X      |       |       |
- Estudar tecnologias que serão utilizadas  |     X    |    X      |       |       |
- Organizar wiki do projeto |     X    |    X      |       |       |
+Atividades  | Janeiro  | Fevereiro | Março | Abril | Maio | Junho | Julho | Agosto |
+----------- | -------- |-----------|------ |-------|------|-------|-------|--------|
+ Elaborar ideias para o projeto    |   X   |    X  |      |       |       |        |
+ Definir tecnologias que serão utilizadas  |     X |    X |       |       |        |
+ Estudar tecnologias que serão utilizadas  |     X |    X |       |       |        |
+ Estudar sistemas semelhantes      |       |       |      |       |       |        |
+ Organizar wiki do projeto |   X   |   X   |       |      |       |       |        |
 
 
 Legenda:
