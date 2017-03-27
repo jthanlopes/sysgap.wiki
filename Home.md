@@ -79,13 +79,13 @@ _______
 
 Atividades                                        | Janeiro  | Fevereiro | Março | Abril | Maio | Junho | Julho | Agosto |
 --------------------------------------------------| -------- |-----------|------ |-------|------|-------|-------|--------|
- Elaborar ideias para o projeto                   |     X    |    X      |   X   |       |      |       |       |        |
- Definir tecnologias que serão utilizadas         |     X    |    X      |       |       |      |       |       |        |
- Estudar tecnologias que serão utilizadas         |     X    |    X      |       |       |      |       |       |        |
- Estudar sistemas semelhantes                     |          |           |       |       |      |       |       |        |
- Construir diagrama E-R                           |          |           |       |       |      |       |       |        |
- Implementar base de dados                        |          |           |       |       |      |       |       |        |
- Preparar a estrutura de desenvolvimento          |          |           |       |       |      |       |       |        |
+ Elaborar ideias para o projeto                   |     X    |     X     |   X   |      |      |       |       |        |
+ Definir tecnologias que serão utilizadas         |     X    |     X     |   O   |       |      |       |       |        |
+ Estudar tecnologias que serão utilizadas         |     X    |     X     |   O   |   -   |   -  |       |       |        |
+ Estudar sistemas semelhantes                     |     X    |     X     |   X   |       |      |       |       |        |
+ Construir diagrama E-R                           |     -    |     -     |   -   |   -   |      |       |       |        |
+ Implementar base de dados                        |     -    |     -     |   -   |   -   |      |       |       |        |
+ Preparar a estrutura de desenvolvimento          |     -    |     -     |   O   |   -   |      |       |       |        |
  Implementar a aplicação e suas funcionalidades   |     -    |     -     |   -   |   -   |   -  |   -   |   -   |   -    |
  Fazer testes no sistema                          |     -    |     -     |   -   |   -   |   -  |   -   |   -   |   -    |
  Organizar wiki do projeto                        |     X    |     X     |   O   |   -   |   -  |   -   |   -   |   -    |
