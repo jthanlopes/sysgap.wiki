@@ -23,6 +23,8 @@ A seguir serão apresentados os objetivos específicos do trabalho.
 * Desenvolver diagramas, requisitos e wireframes da aplicação;
 * Implementar o CRUD do sistema;
 * Implementar todas as funcionalidades da aplicação.
+* Criar rotina de testes.
+* Manter a wiki atualizada.
 
 ### **Levantamento dos Requisitos**
 As técnicas usadas no levantamento de requisitos foram:
