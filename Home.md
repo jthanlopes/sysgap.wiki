@@ -74,7 +74,7 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
 ### **Cronograma**
-A seguir será apresentado o cronograma do trabalho.
+A seguir será apresentado o cronograma do projeto.
 _______
 
 Atividades                                        | Janeiro  | Fevereiro | Março | Abril | Maio | Junho | Julho | Agosto |
