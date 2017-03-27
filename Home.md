@@ -1,7 +1,7 @@
 ![logo](http://187.7.106.14:7963/uploads/Gruppelli/engenharia-de-software-iii-roteiros/0cc82b6032/logo.jpg)
 
 # **SysGAP**
-### **Sistema gerenciador de agências, produtoras e freelancers**
+### **Sistema gerenciador de agências, produtoras e _freelancers_**
 
 #### **Curso:** Tecnólogo em Análise e Desenvolvimento de Sistemas 
 #### **Discente:** Jonathan Lopes dos Santos
@@ -10,10 +10,10 @@
 ______
 
 ### **Motivação / Justificativa**
-Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de freelancers, porém não foram encontrados sistemas que cadastrem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outros problemas encontrados durante a pesquisa e que serão melhorados com o novo sistema são os filtros de pesquisa que costumam ser limitados ou imprecisos e o sistema de avaliação que costuma ser único (não têm um diferencial para empresas) e extremamente simples.
+Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não foram encontrados sistemas que cadastrem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outros problemas encontrados durante a pesquisa e que serão melhorados com o novo sistema são os filtros de pesquisa que costumam ser limitados ou imprecisos e o sistema de avaliação que costuma ser único (não têm um diferencial para empresas) e extremamente simples.
 
 ### **Objetivo Geral**
-Pesquisar, discutir e implementar uma aplicação web para cadastro de agências, produtoras e freelancers. O objetivo principal é facilitar a comunicação entre esses três meios e oferecer recursos avançados de busca, que conterão filtros, como por exemplo: categoria, subcategoria, estado, nota, cnpj, agência, freelancer ou produtora, recomendações, tecnologia específica. Conterá também um sistema de avaliação/indicação, onde existirá uma avaliação pública e uma avaliação mais completa que só poderá ser visualizada pelas agência ou somente pelas produtoras ou freelancers.
+Pesquisar, discutir e implementar uma aplicação web para cadastro de agências, produtoras e freelancers. O objetivo principal é facilitar a comunicação entre esses três meios e oferecer recursos avançados de busca, que conterão filtros, como por exemplo: categoria, subcategoria, estado, nota, cnpj, agência, freelancer ou produtora, recomendações, tecnologia específica. Conterá também um sistema de avaliação/indicação, onde existirá uma avaliação pública e uma avaliação mais completa que só poderá ser visualizada pelas agência ou somente pelas produtoras ou _freelancers_.
 
 ### **Objetivos Específicos** 
 A seguir serão apresentados os objetivos específicos do trabalho.
@@ -26,7 +26,7 @@ A seguir serão apresentados os objetivos específicos do trabalho.
 
 ### **Levantamento dos Requisitos**
 As técnicas usadas no levantamento de requisitos foram:
-* Brainstorming;
+* _Brainstorming_;
 * Análise de sistemas existentes.
 
 ### **Requisitos Funcionais**
@@ -37,11 +37,11 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF004] - CRUD de administradores;
 * [RF005] - Avaliação simplificada;
 * [RF006] - Avaliação completa;
-* [RF007] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, freelancer ou produtora, recomendações, tecnologia específica.
-* [RF008] - Cadastro de jobs feito por produtoras e agências;
-* [RF009] - Criação de equipes de freelancers para jobs;
-* [RF010] - Board de jobs em aberto;
-* [RF011] - Notificação de novos jobs no perfil.
+* [RF007] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
+* [RF008] - Cadastro de _jobs_ feito por produtoras e agências;
+* [RF009] - Criação de equipes de _freelancers_ para _jobs_;
+* [RF010] - _Board_ de _jobs_ em aberto;
+* [RF011] - Notificação de novos _jobs_ no perfil.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
@@ -56,10 +56,10 @@ O projeto possui os seguintes requisitos não funcionais:
 
 ### **Tecnologías que serão utilizadas**
 
-MeteorJS (framework open-source e full-stack)
- * Server - NodeJS
- * Database - Mongo
- * Client - VueJS ou ReactJS
+MeteorJS (_framework open-source_ e _full-stack_)
+ * Servidor - NodeJS
+ * Banco de dados - Mongo
+ * Cliente - VueJS ou ReactJS
 
 ### **Funcionamento do sistema de avaliação**
 
@@ -79,31 +79,18 @@ _______
 
 Atividades                                        | Janeiro  | Fevereiro | Março | Abril | Maio | Junho | Julho | Agosto |
 --------------------------------------------------| -------- |-----------|------ |-------|------|-------|-------|--------|
- Elaborar ideias para o projeto                   |     X    |    X      |       |       |      |       |       |        |
+ Elaborar ideias para o projeto                   |     X    |    X      |   X   |       |      |       |       |        |
  Definir tecnologias que serão utilizadas         |     X    |    X      |       |       |      |       |       |        |
  Estudar tecnologias que serão utilizadas         |     X    |    X      |       |       |      |       |       |        |
  Estudar sistemas semelhantes                     |          |           |       |       |      |       |       |        |
  Construir diagrama E-R                           |          |           |       |       |      |       |       |        |
  Implementar base de dados                        |          |           |       |       |      |       |       |        |
  Preparar a estrutura de desenvolvimento          |          |           |       |       |      |       |       |        |
- Implementar a aplicação e suas funcionalidades   |          |           |       |       |      |       |       |        |
- Fazer testes no sistema                          |          |           |       |       |      |       |       |        |
- Organizar wiki do projeto                        |     X    |   X       |       |       |      |       |       |        |
-
+ Implementar a aplicação e suas funcionalidades   |     -    |     -     |   -   |   -   |   -  |   -   |   -   |   -    |
+ Fazer testes no sistema                          |     -    |     -     |   -   |   -   |   -  |   -   |   -   |   -    |
+ Organizar wiki do projeto                        |     X    |     X     |   O   |   -   |   -  |   -   |   -   |   -    |
 
 Legenda:
 * - :  Em Espera 
 * O : Em Andamento 
 * X : Concluído 
-
-
-
-
-
-
-
-
-
-
-
-
