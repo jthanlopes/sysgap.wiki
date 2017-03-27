@@ -77,13 +77,16 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 A seguir será apresentado o cronograma do trabalho.
 _______
 
-Atividades  | Janeiro  | Fevereiro | Março | Abril | Maio | Junho | Julho | Agosto |
------------ | -------- |-----------|------ |-------|------|-------|-------|--------|
- Elaborar ideias para o projeto    |   X   |    X  |      |       |       |        |
- Definir tecnologias que serão utilizadas  |     X |    X |       |       |        |
- Estudar tecnologias que serão utilizadas  |     X |    X |       |       |        |
- Estudar sistemas semelhantes      |       |       |      |       |       |        |
- Organizar wiki do projeto |   X   |   X   |       |      |       |       |        |
+Atividades                                 | Janeiro  | Fevereiro | Março | Abril | Maio | Junho | Julho | Agosto |
+-------------------------------------------| -------- |-----------|------ |-------|------|-------|-------|--------|
+ Elaborar ideias para o projeto            |     X    |    X      |       |       |      |       |       |        |
+ Definir tecnologias que serão utilizadas  |     X    |    X      |       |       |      |       |       |        |
+ Estudar tecnologias que serão utilizadas  |     X    |    X      |       |       |      |       |       |        |
+ Estudar sistemas semelhantes              |          |           |       |       |      |       |       |        |
+ Construir diagrama E-R                    |          |           |       |       |      |       |       |        |
+ Implementar base de dados                 |          |           |       |       |      |       |       |        |
+ Preparar a estrutura de desenvolvimento   |          |           |       |       |      |       |       |        |
+ Organizar wiki do projeto                 |   X      |   X       |       |       |      |       |       |        |
 
 
 Legenda:
