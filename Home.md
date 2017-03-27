@@ -44,6 +44,7 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF009] - Criação de equipes de _freelancers_ para _jobs_;
 * [RF010] - _Board_ de _jobs_ em aberto;
 * [RF011] - Notificação de novos _jobs_ no perfil.
+* [RF012] - Cadastro de portfólio.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
