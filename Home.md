@@ -25,8 +25,8 @@ A seguir serão apresentados os objetivos específicos do trabalho.
 * Implementar todas as funcionalidades da aplicação.
 * Criar rotina de testes.
 * Manter a wiki atualizada.
-* Desenvolver relatório.
-* Desenvolver artigo.
+* Desenvolver o relatório.
+* Desenvolver o artigo.
 
 ### **Levantamento dos Requisitos**
 As técnicas usadas no levantamento de requisitos foram:
