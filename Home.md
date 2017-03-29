@@ -82,7 +82,7 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 A seguir será apresentado o cronograma do projeto.
 _______
 
-Atividades           |Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|
+Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
 :---------------------:|:-------:|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
  Elaborar ideias para o projeto                |X|X|X||||||||||
  Definir tecnologias que serão utilizadas      |X|X|O|#|||||||||
