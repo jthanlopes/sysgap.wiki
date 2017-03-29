@@ -84,21 +84,21 @@ _______
 
 Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
 :---------------------:|:-------:|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
- Elaborar ideias para o projeto                |X|X|X||||||||||
- Definir tecnologias que serão utilizadas      |X|X|O|E|||||||||
- Estudar tecnologias que serão utilizadas      |X|X|O|E|E|||||||
- Estudar sistemas semelhantes                  |X|X|X|E|||||||||
- Construir diagrama E-R                        |||E|E|||||||||
- Implementar base de dados                     ||||E|E||||||||
- Preparar a estrutura de desenvolvimento       |||O|E|||||||||
- Implementar CRUD de administrador             ||||E|||||||||
- Implementar CRUD de freelancer                |||||E|E|||||||
- Implementar CRUD de agência e produtora       |||||E|E|||||||
- Implementar funcionalidades                   ||||||E|E|E|E|E|||
- Fazer testes no sistema                       ||||||||||E|E||
- Organizar wiki do projeto                     |X|X|O|E|E|E|E|E|E|E|E|E|
+ Elaborar ideias para o projeto                |V|V|V||||||||||
+ Definir tecnologias que serão utilizadas      |V|V|O|X|||||||||
+ Estudar tecnologias que serão utilizadas      |V|V|O|X|X|||||||
+ Estudar sistemas semelhantes                  |V|V|V|X|||||||||
+ Construir diagrama E-R                        |||X|X|||||||||
+ Implementar base de dados                     ||||X|X||||||||
+ Preparar a estrutura de desenvolvimento       |||O|X|||||||||
+ Implementar CRUD de administrador             ||||X|||||||||
+ Implementar CRUD de freelancer                |||||X|X|||||||
+ Implementar CRUD de agência e produtora       |||||X|X|||||||
+ Implementar funcionalidades                   ||||||X|X|X|X|X|||
+ Fazer testes no sistema                       ||||||||||X|X||
+ Organizar wiki do projeto                     |V|V|O|X|X|X|X|X|X|X|X|X|
 
 Legenda:
-* # : Em Espera 
+* X : Em Espera 
 * O : Em Andamento 
-* X : Concluído 
+* V : Concluído 
