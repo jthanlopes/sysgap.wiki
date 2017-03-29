@@ -6,14 +6,14 @@
 #### **Curso:** Tecnólogo em Análise e Desenvolvimento de Sistemas 
 #### **Discente:** Jonathan Lopes dos Santos
 #### **E-mail:** jthan.lopes@gmail.com
-#### **Orientador:** Prof. Me. Ângelo Luz 
+#### **Orientador:** Prof. Me. Ângelo Gonçalves da Luz 
 ______
 
 ### **Motivação / Justificativa**
 Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não foram encontrados sistemas que cadastrem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outros problemas encontrados durante a pesquisa e que serão melhorados com o novo sistema são os filtros de pesquisa que costumam ser limitados ou imprecisos e o sistema de avaliação que costuma ser único (não têm um diferencial para empresas) e extremamente simples.
 
 ### **Objetivo Geral**
-Pesquisar, discutir e implementar uma aplicação web para cadastro de agências, produtoras e freelancers. O objetivo principal é facilitar a comunicação entre esses três meios e oferecer recursos avançados de busca, que conterão filtros, como por exemplo: categoria, subcategoria, estado, nota, cnpj, agência, freelancer ou produtora, recomendações, tecnologia específica. Conterá também um sistema de avaliação/indicação, onde existirá uma avaliação pública e uma avaliação mais completa que só poderá ser visualizada pelas agência ou somente pelas produtoras ou _freelancers_.
+Implementar uma aplicação web para cadastro de agências, produtoras e freelancers. O objetivo principal é facilitar a comunicação entre esses três meios e oferecer recursos avançados de busca, que conterão filtros, como por exemplo: categoria, subcategoria, estado, nota, cnpj, agência, freelancer ou produtora, recomendações, tecnologia específica. Conterá também um sistema de avaliação/indicação, onde existirá uma avaliação pública e uma avaliação mais completa que só poderá ser visualizada pelas agência ou somente pelas produtoras ou _freelancers_.
 
 ### **Objetivos Específicos** 
 A seguir serão apresentados os objetivos específicos do trabalho.
@@ -57,7 +57,7 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF007] - Confirmação de cadastro via email;
 * [RNF008] - Recuperação de senha por email;
 
-### **Tecnologías que serão utilizadas**
+### **Tecnologias que serão utilizadas**
 
 MeteorJS (_framework open-source_ e _full-stack_)
  * Servidor - NodeJS
