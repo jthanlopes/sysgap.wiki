@@ -83,14 +83,17 @@ _______
 Atividades           |Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|
 :---------------------:|:-------:|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
  Elaborar ideias para o projeto                |X|X|X||||||||||
- Definir tecnologias que serão utilizadas      |X|X|O||||||||||
+ Definir tecnologias que serão utilizadas      |X|X|O|#|||||||||
  Estudar tecnologias que serão utilizadas      |X|X|O|#|#|||||||
- Estudar sistemas semelhantes                  |X|X|X||||||||||
+ Estudar sistemas semelhantes                  |X|X|X|#|||||||||
  Construir diagrama E-R                        |||#|#|||||||||
  Implementar base de dados                     ||||#|#||||||||
  Preparar a estrutura de desenvolvimento       |||O|#|||||||||
- Implementar a aplicação e suas funcionalidades||||#|#|#|#|#|||||
- Fazer testes no sistema                       ||||||#|#|#|||||
+ Implementar CRUD de administrador             ||||#|#||||||||
+ Implementar CRUD de freelancer                |||||#||||||||
+ Implementar CRUD de agência e produtora       |||||#|#|#|#|||||
+ Implementar funcionalidades                   ||||||#|#|#|#||||
+ Fazer testes no sistema                       |||||||#|#|#||||
  Organizar wiki do projeto                     |X|X|O|#|#|#|#|#|||||
 
 Legenda:
