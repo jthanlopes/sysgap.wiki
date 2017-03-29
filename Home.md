@@ -92,8 +92,8 @@ Atividades           |Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Set
  Implementar base de dados                     ||||#|#||||||||
  Preparar a estrutura de desenvolvimento       |||O|#|||||||||
  Implementar CRUD de administrador             ||||#|||||||||
- Implementar CRUD de freelancer                ||||||#|#||||||
- Implementar CRUD de agência e produtora       |||||||#|#|||||
+ Implementar CRUD de freelancer                |||||#|#|||||||
+ Implementar CRUD de agência e produtora       |||||#|#|||||||
  Implementar funcionalidades                   ||||||#|#|#|#|#|||
  Fazer testes no sistema                       ||||||||||#|#||
  Organizar wiki do projeto                     |X|X|O|#|#|#|#|#|#|#|#|#|
