@@ -16,7 +16,7 @@ Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para
 Implementar uma aplicação web para cadastro de agências, produtoras e freelancers. O objetivo principal é facilitar a comunicação entre esses três meios e oferecer recursos avançados de busca, que conterão filtros, como por exemplo: categoria, subcategoria, estado, nota, cnpj, agência, freelancer ou produtora, recomendações, tecnologia específica. Conterá também um sistema de avaliação/indicação, onde existirá uma avaliação pública e uma avaliação mais completa que só poderá ser visualizada pelas agência ou somente pelas produtoras ou _freelancers_.
 
 ### **Objetivos Específicos** 
-A seguir serão apresentados os objetivos específicos do trabalho.
+Para alcançar o objetivo geral do trabalho, os seguintes objetivos específicos foram levantados:
 * Pesquisar sistemas semelhantes;
 * Elaborar o cronograma da aplicação;
 * Pesquisar e definir tecnologias que serão utilizadas;
@@ -99,6 +99,6 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
  Organizar wiki do projeto                     |X|X|O|#|#|#|#|#|#|#|#|#|
 
 Legenda:
-* - :  Em Espera 
+* # :  Em Espera 
 * O : Em Andamento 
 * X : Concluído 
