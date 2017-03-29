@@ -25,6 +25,8 @@ A seguir serão apresentados os objetivos específicos do trabalho.
 * Implementar todas as funcionalidades da aplicação.
 * Criar rotina de testes.
 * Manter a wiki atualizada.
+* Desenvolver relatório.
+* Desenvolver artigo.
 
 ### **Levantamento dos Requisitos**
 As técnicas usadas no levantamento de requisitos foram:
@@ -90,11 +92,11 @@ Atividades           |Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Set
  Implementar base de dados                     ||||#|#||||||||
  Preparar a estrutura de desenvolvimento       |||O|#|||||||||
  Implementar CRUD de administrador             ||||#|#||||||||
- Implementar CRUD de freelancer                |||||#||||||||
- Implementar CRUD de agência e produtora       |||||#|#|#|#|||||
- Implementar funcionalidades                   ||||||#|#|#|#||||
- Fazer testes no sistema                       |||||||#|#|#||||
- Organizar wiki do projeto                     |X|X|O|#|#|#|#|#|||||
+ Implementar CRUD de freelancer                ||||||#|#||||||
+ Implementar CRUD de agência e produtora       |||||||#|#|#||||
+ Implementar funcionalidades                   ||||||#|#|#|#|#|||
+ Fazer testes no sistema                       ||||||||||#|#||
+ Organizar wiki do projeto                     |X|X|O|#|#|#|#|#|#|#|#|#|
 
 Legenda:
 * - :  Em Espera 
