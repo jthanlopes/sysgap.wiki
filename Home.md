@@ -99,6 +99,6 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
  Organizar wiki do projeto                     |X|X|O|E|E|E|E|E|E|E|E|E|
 
 Legenda:
-* E : Em Espera 
+* # : Em Espera 
 * O : Em Andamento 
 * X : Concluído 
