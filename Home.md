@@ -10,7 +10,7 @@
 ______
 
 ### **Motivação / Justificativa**
-Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não foram encontrados sistemas que cadastrem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outros problemas encontrados durante a pesquisa e que serão melhorados com o novo sistema são os filtros de pesquisa que costumam ser limitados ou imprecisos e o sistema de avaliação é único (não possui um diferencial para empresas) e extremamente simples.
+Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não foram encontrados sistemas que cadastrem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outros problemas encontrados durante a pesquisa e que serão melhorados com o novo sistema são os filtros de pesquisa que costumam ser limitados ou imprecisos e o sistema de avaliação que é único, ou seja, não possui um diferencial para empresas, além de ser extremamente simples.
 
 ### **Objetivo Geral**
 Implementar uma aplicação web para cadastro de agências, produtoras, _freelancers_ e _jobs_. O objetivo principal é facilitar a comunicação entre esses meios e oferecer recursos avançados de busca e avaliação/indicação.
@@ -20,7 +20,7 @@ Para alcançar o objetivo geral do trabalho, os seguintes objetivos específicos
 * Pesquisar sistemas semelhantes;
 * Elaborar o cronograma da aplicação;
 * Pesquisar e definir tecnologias que serão utilizadas;
-* Desenvolver diagramas, requisitos e wireframes da aplicação;
+* Desenvolver diagramas, requisitos e _wireframes_ da aplicação;
 * Implementar o CRUD do sistema;
 * Implementar todas as funcionalidades da aplicação.
 * Criar rotina de testes.
@@ -37,7 +37,7 @@ As técnicas usadas no levantamento de requisitos foram:
 O projeto possui os seguintes requisitos funcionais:
 * [RF001] - CRUD de agências;
 * [RF002] - CRUD de produtoras;
-* [RF003] - CRUD de freelancers;
+* [RF003] - CRUD de _freelancers_;
 * [RF004] - CRUD de administradores;
 * [RF005] - Avaliação simplificada;
 * [RF006] - Avaliação completa;
@@ -47,18 +47,18 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF010] - _Board_ de _jobs_ em aberto;
 * [RF011] - Notificação de novos _jobs_ no perfil;
 * [RF012] - Cadastro de portfólio;
-* [RF013] - Sistema de chat.
+* [RF013] - Sistema de _chat_.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
 * [RNF001] - Login com redes sociais;
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
 * [RNF003] - O sistema web será desenvolvido com MeteorJS;
-* [RNF004] - O sistema deve classificar os jobs conforme a experiência da produtora ou freelancer;
+* [RNF004] - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
 * [RNF005] - Será responsivo;
-* [RNF006] - Criptografia com bcrypt;
-* [RNF007] - Confirmação de cadastro via email;
-* [RNF008] - Recuperação de senha por email.
+* [RNF006] - Criptografia com Bcrypt;
+* [RNF007] - Confirmação de cadastro via _email_;
+* [RNF008] - Recuperação de senha por _email_.
 
 ### **Tecnologias que serão utilizadas**
 
@@ -69,7 +69,7 @@ MeteorJS (_framework open-source_ e _full-stack_)
 
 ### **Funcionamento do sistema de avaliação**
 
-A aplicação contará com dois sistemas de avaliação, ambos funcionarão com avaliação em “estrela”, o público será como uma avaliação geral, e o outro sistema vai ser exibido conforme a categoria (agência, produtora ou freelancers) e vai contar com mais pontos de avaliação e uma área para avaliação descritiva.
+A aplicação contará com dois sistemas de avaliação, ambos funcionarão com avaliação em “estrela”, o público será como uma avaliação geral e será baseado nas outras avaliações, o outro sistema vai contar com mais pontos de avaliação e uma área para avaliação descritiva.
 
 **Avaliação feita pelas agências e produtoras:** pontualidade, conhecimentos, trabalho em equipe, você recomendaria esse freela?
 
