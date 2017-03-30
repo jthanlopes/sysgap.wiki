@@ -46,7 +46,8 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF009] - Criação de equipes de _freelancers_;
 * [RF010] - _Board_ de _jobs_ em aberto;
 * [RF011] - Notificação de novos _jobs_ no perfil;
-* [RF012] - Cadastro de portfólio.
+* [RF012] - Cadastro de portfólio;
+* [RF013] - Sistema de chat.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
@@ -57,7 +58,7 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF005] - Será responsivo;
 * [RNF006] - Criptografia com bcrypt;
 * [RNF007] - Confirmação de cadastro via email;
-* [RNF008] - Recuperação de senha por email;
+* [RNF008] - Recuperação de senha por email.
 
 ### **Tecnologias que serão utilizadas**
 
