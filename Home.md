@@ -40,15 +40,18 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF002] - CRUD de produtoras;
 * [RF003] - CRUD de _freelancers_;
 * [RF004] - CRUD de administradores;
-* [RF005] - Avaliação simplificada;
-* [RF006] - Avaliação completa;
-* [RF007] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
-* [RF008] - Cadastro de _jobs_;
-* [RF009] - Criação de equipes de _freelancers_;
-* [RF010] - _Board_ de _jobs_ em aberto;
-* [RF011] - Notificação de novos _jobs_ no perfil;
-* [RF012] - Cadastro de portfólio;
-* [RF013] - Sistema de _chat_.
+* [RF005] - CRUD de notícias (eventos, palestras, cursos, certificações, marketing de agências ou produtoras);
+* [RF006] - Avaliação simplificada;
+* [RF007] - Avaliação completa;
+* [RF008] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
+* [RF009] - Cadastro de _jobs_;
+* [RF010] - Criação e gerenciamento de equipes de _freelancers_;
+* [RF011] - _Board_ para gerenciar _jobs_;
+* [RF012] - Notificação de novos _jobs_ no perfil;
+* [RF013] - Cadastro de portfólio;
+* [RF014] - Chat e envio de _e-mail_ para tirar dúvidas com o administrador;
+* [RF015] - Troca de mensagem em tempo real;
+* [RF016] - Sistema de pontuação para gerar rankin's.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
@@ -56,10 +59,13 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
 * [RNF003] - O sistema web será desenvolvido com MeteorJS;
 * [RNF004] - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
-* [RNF005] - Será responsivo;
+* [RNF005] - As páginas serão responsivas e reativas;
 * [RNF006] - Criptografia com Bcrypt;
 * [RNF007] - Confirmação de cadastro via _email_;
 * [RNF008] - Recuperação de senha por _email_.
+* [RNF009] - Cada usuário terá sua própria página de perfil;
+* [RNF010] - Na home deve ter um rank de frellancer, produtoras e agências ordenados por pontuação;
+* [RNF011] - Na home também serão mostrados as notícias listadas por cidade.
 
 ### **Tecnologias que serão utilizadas**
 
