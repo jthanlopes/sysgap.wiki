@@ -20,12 +20,13 @@ Para alcançar o objetivo geral do trabalho, os seguintes objetivos específicos
 * Pesquisar sistemas semelhantes;
 * Elaborar o cronograma da aplicação;
 * Pesquisar e definir tecnologias que serão utilizadas;
-* Desenvolver diagramas, requisitos e _wireframes_ da aplicação;
+* Desenvolver requisitos funcionais e não funcionais;
+* Desenvolver diagramas e _wireframes_ da aplicação;
+* Desenvolver o relatório da aplicação.
 * Implementar o CRUD do sistema;
 * Implementar todas as funcionalidades da aplicação.
-* Criar rotina de testes.
+* Criar e realizar rotina de testes.
 * Manter a wiki atualizada.
-* Desenvolver o relatório.
 * Desenvolver o artigo.
 
 ### **Levantamento dos Requisitos**
