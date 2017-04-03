@@ -51,7 +51,9 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF013] - Cadastro de portfólio;
 * [RF014] - Chat e envio de _e-mail_ para tirar dúvidas com o administrador;
 * [RF015] - Troca de mensagem em tempo real;
-* [RF016] - Sistema de pontuação para gerar rankin's.
+* [RF016] - Sistema de pontuação para gerar rankin's;
+* [RF017] - Criar sistema de relatórios;
+* [RF018] - Criar sistema de gráficos.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
