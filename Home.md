@@ -41,7 +41,7 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF003] - CRUD de _freelancers_;
 * [RF004] - CRUD de administradores;
 * [RF005] - CRUD de notícias (eventos, palestras, cursos, certificações, marketing de agências ou produtoras);
-* [RF006] - Avaliação simplificada;
+* [RF006] - Avaliação simplificada automática;
 * [RF007] - Avaliação completa;
 * [RF008] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
 * [RF009] - Cadastro de _jobs_;
@@ -76,7 +76,7 @@ MeteorJS (_framework open-source_ e _full-stack_)
 
 ### **Funcionamento do sistema de avaliação**
 
-A aplicação contará com dois sistemas de avaliação, ambos funcionarão com avaliação em “estrela”, o público será como uma avaliação geral e será baseado nas outras avaliações, o outro sistema vai contar com mais pontos de avaliação e uma área para avaliação descritiva.
+A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
 
 **Avaliação feita pelas agências e produtoras:** pontualidade, conhecimentos, trabalho em equipe, você recomendaria esse freela?
 
