@@ -10,7 +10,7 @@
 ______
 
 ### **Motivação / Justificativa**
-Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não foram encontrados sistemas que cadastrem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outros problemas encontrados durante a pesquisa e que serão melhorados com o novo sistema são os filtros de pesquisa que costumam ser limitados ou imprecisos e o sistema de avaliação que é único, ou seja, não possui um diferencial para empresas, além de ser extremamente simples.
+Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não foram encontrados sistemas que cadastrem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado.
 
 ### **Objetivo Geral**
 Implementar uma aplicação web para cadastro e gerenciamento de agências, produtoras, _freelancers_ e _jobs_. 
