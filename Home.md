@@ -72,9 +72,8 @@ O projeto possui os seguintes requisitos não funcionais:
 
 ### **Tecnologias que serão utilizadas**
 
-MeteorJS (_framework open-source_ e _full-stack_)
- * Servidor - NodeJS
- * Banco de dados - Mongo
+Laravel 5.4 (_framework_ PHP _open-source_)
+ * Banco de dados - MariaDB
  * Cliente - VueJS ou ReactJS
 
 ### **Funcionamento do sistema de avaliação**
