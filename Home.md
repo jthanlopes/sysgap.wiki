@@ -5,7 +5,7 @@
 
 **Curso:** Tecnólogo em Análise e Desenvolvimento de Sistemas <br/>
 **Discente:** Jonathan Lopes dos Santos <br/>
-**E-mail:** jthan.lopes@gmail.com </br>
+**E-mail:** jthan.lopes@gmail.com <br/>
 **Orientador:** Prof. Me. Ângelo Gonçalves da Luz </br>
 ______
 
