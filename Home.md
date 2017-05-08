@@ -60,7 +60,7 @@ O projeto possui os seguintes requisitos funcionais:
 O projeto possui os seguintes requisitos não funcionais:
 * [RNF001] - Login com redes sociais;
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
-* [RNF003] - O sistema web será desenvolvido com MeteorJS;
+* [RNF003] - O sistema web será desenvolvido com Laravel;
 * [RNF004] - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
 * [RNF005] - As páginas serão responsivas e reativas;
 * [RNF006] - Criptografia com Bcrypt;
