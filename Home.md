@@ -88,7 +88,7 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
 ### Diagramas
-
+A seguir será apresentado o diagram E-R e o diagrama de casos de uso da aplicação.
 #### Diagrama E-R
 
 #### Diagrama de casos de uso
