@@ -41,8 +41,8 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF003] - CRUD de _freelancers_;
 * [RF004] - CRUD de administradores;
 * [RF005] - CRUD de notícias (eventos, palestras, cursos, certificações, marketing de agências ou produtoras);
-* [RF006] - Avaliação simplificada automática;
-* [RF007] - Avaliação completa;
+* [RF006] - Avaliação por categorias e com área descritiva;
+* [RF007] - Avaliação geral automática, média feita a partir de todas as avaliações do usuário;
 * [RF008] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
 * [RF009] - Cadastro de _jobs_;
 * [RF010] - Criação e gerenciamento de equipes de _freelancers_;
@@ -50,11 +50,11 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF012] - Notificação de novos _jobs_ no perfil;
 * [RF013] - Cadastro de portfólio;
 * [RF014] - Chat e envio de _e-mail_ para tirar dúvidas com o administrador;
-* [RF015] - Troca de mensagem em tempo real;
+* [RF015] - Troca de mensagem em tempo real entre usuários;
 * [RF016] - Sistema de pontuação para gerar os rankings;
 * [RF017] - Sistema para pagamento dos jobs;
-* [RF018] - Criar sistema de relatórios;
-* [RF019] - Criar sistema de gráficos.
+* [RF018] - Sistema de relatórios;
+* [RF019] - Sistema de gráficos.
 
 ### **Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
@@ -66,9 +66,9 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF006] - Criptografia com Bcrypt;
 * [RNF007] - Confirmação de cadastro via _email_;
 * [RNF008] - Recuperação de senha por _email_;
-* [RNF009] - Cada usuário terá sua própria página de perfil;
+* [RNF009] - Cada usuário terá sua própria página de perfil para gerenciar;
 * [RNF010] - Na home deverá ter rankings de _frellancers_, produtoras e agências ordenados por pontuação;
-* [RNF011] - Na home também serão mostrados as notícias listadas por cidade.
+* [RNF011] - Na home também serão mostrados as notícias cadastradas listadas por cidade.
 
 ### **Tecnologias que serão utilizadas**
 
