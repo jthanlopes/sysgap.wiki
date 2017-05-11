@@ -72,9 +72,9 @@ O projeto possui os seguintes requisitos não funcionais:
 
 ### **Tecnologias que serão utilizadas**
 
-Laravel 5.4 (_framework_ PHP _open-source_)
- * Banco de dados - MariaDB
- * Cliente - VueJS ou ReactJS
+Servidor - Laravel 5.4: _Framework_ PHP _open-source_.
+*Banco de dados - MariaDB:* Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL.
+Cliente - VueJS:
 
 ### **Funcionamento do sistema de avaliação**
 
