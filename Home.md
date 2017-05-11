@@ -87,6 +87,11 @@ A aplicação terá um sistema de avaliação do tipo “estrela”, que contar�
 Foi utilizado o site mindmeister.com para representar as principais ideias do projeto.
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
+### Diagramas
+
+## Diagrama E-R
+
+## Diagrama de casos de uso
 ### **Cronograma**
 A seguir será apresentado o cronograma do projeto.
 _______
