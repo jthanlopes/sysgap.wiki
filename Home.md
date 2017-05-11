@@ -73,7 +73,7 @@ O projeto possui os seguintes requisitos não funcionais:
 ### **Tecnologias que serão utilizadas**
 
 **Servidor - Laravel 5.4:** _Framework_ PHP _open-source_. <br/><br/>
-**Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam o banco: Wikipedia, WordPress e Google.
+**Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
 <br/><br/>**Cliente - VueJS:**
 
 ### **Funcionamento do sistema de avaliação**
