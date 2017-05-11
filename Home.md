@@ -89,9 +89,10 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 
 ### Diagramas
 
-## Diagrama E-R
+#### Diagrama E-R
 
-## Diagrama de casos de uso
+#### Diagrama de casos de uso
+
 ### **Cronograma**
 A seguir será apresentado o cronograma do projeto.
 _______
