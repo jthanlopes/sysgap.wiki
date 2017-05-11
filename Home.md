@@ -10,7 +10,7 @@
 ______
 
 ### **Motivação / Justificativa**
-Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não existem sistemas que cadastrem e gerenciem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. A aplicação contará com filtros detalhados de pesquisa, sistema de avaliação diferenciado, perfil de usuário com cadastro de portfólios, certificações, conhecimentos específicos, formação acadêmica e experiências profissionais. Possibilidade de criar e gerenciar grupos de _freelancers_ e _jobs_. Rankings atualizados em tempo real. Geração de relatórios e gráficos e sistema para pagamentos dos _jobs_.
+Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não existem sistemas que cadastrem e gerenciem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. A aplicação contará com filtros detalhados de pesquisa, sistema de avaliação diferenciado, perfil de usuário com cadastro de portfólios, certificações, conhecimentos específicos, formação acadêmica e experiências profissionais. Possibilidade de criar e gerenciar grupos de _freelancers_ e _jobs_. Rankings por pontuação. Geração de relatórios e gráficos e sistema para pagamentos dos _jobs_.
 
 ### **Objetivo Geral**
 Implementar uma aplicação web para cadastro e gerenciamento de agências, produtoras, _freelancers_ e _jobs_. 
@@ -62,13 +62,14 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
 * [RNF003] - O sistema web será desenvolvido com Laravel;
 * [RNF004] - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
-* [RNF005] - As páginas serão responsivas e reativas;
-* [RNF006] - Criptografia com Bcrypt;
-* [RNF007] - Confirmação de cadastro via _email_;
-* [RNF008] - Recuperação de senha por _email_;
-* [RNF009] - Cada usuário terá sua própria página de perfil para gerenciar;
-* [RNF010] - Na home deverá ter rankings de _frellancers_, produtoras e agências ordenados por pontuação;
-* [RNF011] - Na home também serão mostrados as notícias cadastradas listadas por cidade.
+* [RNF005] - As páginas serão responsivas;
+* [RNF006] - Os formulários serão validados com Vue.js;
+* [RNF007] - Criptografia com Bcrypt;
+* [RNF008] - Confirmação de cadastro via _email_;
+* [RNF009] - Recuperação de senha por _email_;
+* [RNF010] - Cada usuário terá sua própria página de perfil para gerenciar;
+* [RNF011] - Na home deverá ter rankings de _frellancers_, produtoras e agências ordenados por pontuação;
+* [RNF012] - Na home também serão mostrados as notícias cadastradas listadas por cidade.
 
 ### **Tecnologias que serão utilizadas**
 
