@@ -73,7 +73,7 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF013] - Utilizar API para pegar informações do endereço do usuário.
 
 ### **Tecnologias**
-A seguir serão apresentadas as tecnologias que serão utilizadas nesse projeto.
+A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
 
 **Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência.
