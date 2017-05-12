@@ -72,7 +72,8 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF012] - Na home também serão mostrados as notícias cadastradas listadas por cidade;
 * [RNF013] - Utilizar API para pegar informações do endereço do usuário.
 
-### **Tecnologias que serão utilizadas**
+### **Tecnologias**
+A seguir serão apresentadas as tecnologias que serão utilizadas nesse projeto.
 
 **Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. <br/><br/>
 **Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
@@ -90,7 +91,13 @@ A aplicação terá um sistema de avaliação do tipo “estrela”, que contar�
 Foi utilizado o site mindmeister.com para representar as principais ideias do projeto.
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
-### Considerações da última banca
+### Diagramas
+A seguir serão apresentados o diagrama E-R e o diagrama de casos de uso da aplicação.
+#### Diagrama E-R
+
+<a href="https://github.com/jthanlopes/SysGAP/wiki/Diagrama-de-casos-de-uso">Diagrama de casos de uso </a>
+
+### Considerações da banca anterior
 Dr. Edécio Fernando Iepsen
 <br/>Simples. Pensar em funcionalidades que adicionem maior complexidade ao sistema.
 
@@ -100,12 +107,6 @@ Deixar claro as verdadeiras dificuldades e as necessidades no desenvolvimento de
 
 Gladimir Ceroni Catarino
 <br/>Aumentar a complexidade do sistema ou argumentar melhor defendendo onde está o grau de dificuldade no desenvolvimento deste TCC.
-
-### Diagramas
-A seguir serão apresentados o diagrama E-R e o diagrama de casos de uso da aplicação.
-#### Diagrama E-R
-
-<a href="https://github.com/jthanlopes/SysGAP/wiki/Diagrama-de-casos-de-uso">Diagrama de casos de uso </a>
 
 ### **Cronograma**
 A seguir será apresentado o cronograma do projeto.
