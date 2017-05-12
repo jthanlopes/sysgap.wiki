@@ -75,7 +75,8 @@ O projeto possui os seguintes requisitos não funcionais:
 ### **Tecnologias**
 A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
-**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. <br/>
+**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. 
+
 ![logo](http://image.prntscr.com/image/3dad70f4d87441da9b1572d19cbe0ee2.png)
 Figura 01: Tela do SmartGit
 <br/><br/>
@@ -94,7 +95,6 @@ Figura 01: Tela do SmartGit
 * Homestead
 * Migrations
 * Artisan
-<br/><br/>
 
 ### **Funcionamento do sistema de avaliação**
 
