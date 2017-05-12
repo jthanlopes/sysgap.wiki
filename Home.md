@@ -75,7 +75,7 @@ O projeto possui os seguintes requisitos não funcionais:
 ### **Tecnologias**
 A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
-**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. 
+**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. <br/>
 ![logo](http://image.prntscr.com/image/3dad70f4d87441da9b1572d19cbe0ee2.png)
 Figura 01: Tela do SmartGit
 <br/><br/>
@@ -107,7 +107,7 @@ A aplicação terá um sistema de avaliação do tipo “estrela”, que contar�
 ### Organograma de ideias
 Foi utilizado o site mindmeister.com para representar as principais ideias do projeto.
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
-
+Figura 02: Organograma com as principais ideias do projeto
 ### Diagramas
 A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da aplicação.
 #### Diagrama E-R
