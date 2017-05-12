@@ -92,7 +92,7 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 ![logo](http://image.prntscr.com/image/686b3efc819f4327a28653f552bf81f2.png)
 
 ### Diagramas
-A seguir serão apresentados o diagrama E-R e o diagrama de casos de uso da aplicação.
+A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da aplicação.
 #### Diagrama E-R
 
 <a href="https://github.com/jthanlopes/SysGAP/wiki/Diagrama-de-casos-de-uso">Diagrama de casos de uso </a>
@@ -115,18 +115,18 @@ _______
 Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
 :---------------------:|:-------:|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
  Elaborar ideias para o projeto                |V|V|V||||||||||
- Definir tecnologias que serão utilizadas      |V|V|O|X|||||||||
- Estudar tecnologias que serão utilizadas      |V|V|O|X|X|||||||
- Estudar sistemas semelhantes                  |V|V|V|X|||||||||
- Construir diagrama E-R                        |||X|X|||||||||
- Implementar base de dados                     ||||X|X||||||||
- Preparar a estrutura de desenvolvimento       |||O|X|||||||||
- Implementar CRUD de administrador             ||||X|||||||||
- Implementar CRUD de freelancer                |||||X|X|||||||
- Implementar CRUD de agência e produtora       |||||X|X|||||||
+ Definir tecnologias que serão utilizadas      |V|V|V|V|||||||||
+ Estudar tecnologias que serão utilizadas      |V|V|V|V|O|||||||
+ Estudar sistemas semelhantes                  |V|V|V|V|||||||||
+ Construir diagrama E-R                        |||V|V|O||||||||
+ Implementar base de dados                     ||||V|O||||||||
+ Preparar a estrutura de desenvolvimento       |||V|V|||||||||
+ Implementar CRUD de administrador             ||||V|O||||||||
+ Implementar CRUD de freelancer                |||||O|X|||||||
+ Implementar CRUD de agência e produtora       |||||O|X|||||||
  Implementar funcionalidades                   ||||||X|X|X|X|X|||
  Fazer testes no sistema                       ||||||||||X|X||
- Organizar wiki do projeto                     |V|V|O|X|X|X|X|X|X|X|X|X|
+ Organizar wiki do projeto                     |V|V|V|V|O|X|X|X|X|X|X|X|
 
 Legenda:
 * X : Em Espera 
