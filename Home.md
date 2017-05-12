@@ -69,7 +69,8 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF009] - Recuperação de senha por _email_;
 * [RNF010] - Cada usuário terá sua própria página de perfil para gerenciar;
 * [RNF011] - Na home deverá ter rankings de _frellancers_, produtoras e agências ordenados por pontuação;
-* [RNF012] - Na home também serão mostrados as notícias cadastradas listadas por cidade.
+* [RNF012] - Na home também serão mostrados as notícias cadastradas listadas por cidade;
+* [RNF013] - Utilizar API para pegar informações do endereço do usuário.
 
 ### **Tecnologias que serão utilizadas**
 
