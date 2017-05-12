@@ -105,7 +105,6 @@ Gladimir Ceroni Catarino
 A seguir serão apresentados o diagrama E-R e o diagrama de casos de uso da aplicação.
 #### Diagrama E-R
 
-#### Diagrama de casos de uso
 <a href="https://github.com/jthanlopes/SysGAP/wiki/Diagrama-de-casos-de-uso">Diagrama de casos de uso </a>
 
 ### **Cronograma**
