@@ -81,7 +81,7 @@ A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 Figura 01: Tela do SmartGit (ferramenta gráfica para controle de versão com o Git)
 <br/><br/>
 **Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
-<br/><br/>**Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery.
+<br/><br/>**Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp.
 <br/><br/>**Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. Algumas vantagens:
 * Implementação nativa do Composer
 * Fácil escalabilidade do sistema
