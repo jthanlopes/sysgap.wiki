@@ -91,14 +91,14 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 
 ### Considerações da última banca
 Dr. Edécio Fernando Iepsen
-Simples. Pensar em funcionalidades que adicionem maior complexidade ao sistema.
+<br/>Simples. Pensar em funcionalidades que adicionem maior complexidade ao sistema.
 
 Dr. Paulo Roberto Gomes Luzzardi
-Qual é dificuldade do sistema?
+<br/>Qual é dificuldade do sistema?
 Deixar claro as verdadeiras dificuldades e as necessidades no desenvolvimento deste sistema.
 
 Gladimir Ceroni Catarino
-Aumentar a complexidade do sistema ou argumentar melhor defendendo onde está o grau de dificuldade no desenvolvimento deste TCC.
+<br/>Aumentar a complexidade do sistema ou argumentar melhor defendendo onde está o grau de dificuldade no desenvolvimento deste TCC.
 
 ### Diagramas
 A seguir serão apresentados o diagrama E-R e o diagrama de casos de uso da aplicação.
