@@ -95,7 +95,7 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da aplicação.
 #### Diagrama E-R
 
-<a href="https://github.com/jthanlopes/SysGAP/wiki/Diagrama-de-casos-de-uso">Diagrama de casos de uso </a>
+<a href="https://github.com/jthanlopes/SysGAP/wiki/Diagramas-de-casos-de-uso">Diagrama de casos de uso </a>
 
 ### Considerações da banca anterior
 Dr. Edécio Fernando Iepsen
