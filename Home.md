@@ -78,7 +78,7 @@ A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 **Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. 
 
 ![logo](http://image.prntscr.com/image/3dad70f4d87441da9b1572d19cbe0ee2.png)
-Figura 01: Tela do SmartGit
+Figura 01: Tela do SmartGit (ferramenta gráfica para controle de versão com o Git)
 <br/><br/>
 **Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
 <br/><br/>**Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: HTML5, CSS3, Sass, JavaScript, Jquery.
