@@ -111,7 +111,9 @@ Foi utilizado o site mindmeister.com para representar as principais ideias do pr
 Figura 02: Organograma com as principais ideias do projeto
 ### Diagramas
 A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da aplicação.
-#### Diagrama E-R
+
+![logo](http://i.imgur.com/E7NxAk4.png)
+Figura 03: Diagrama E-R da aplicação
 
 <a href="https://github.com/jthanlopes/SysGAP/wiki/Diagramas-de-casos-de-uso">Diagrama de casos de uso </a>
 
