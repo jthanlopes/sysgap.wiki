@@ -108,15 +108,11 @@ Figura 03: Diagrama E-R da aplicação
 <a href="https://github.com/jthanlopes/SysGAP/wiki/Diagramas-de-casos-de-uso">Diagrama de casos de uso </a>
 
 ### Considerações da banca anterior
-Dr. Edécio Fernando Iepsen
-<br/>Simples. Pensar em funcionalidades que adicionem maior complexidade ao sistema.
-
-Dr. Paulo Roberto Gomes Luzzardi
-<br/>Qual é dificuldade do sistema?
-Deixar claro as verdadeiras dificuldades e as necessidades no desenvolvimento deste sistema.
+Me. Angelo Gonçalves da Luz
+<br/>Documentar sistemas similares.
 
 Gladimir Ceroni Catarino
-<br/>Aumentar a complexidade do sistema ou argumentar melhor defendendo onde está o grau de dificuldade no desenvolvimento deste TCC.
+<br/>Correção no diagrama E-R.
 
 ### **Cronograma**
 A seguir será apresentado o cronograma do projeto.
