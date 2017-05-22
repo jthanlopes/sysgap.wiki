@@ -107,7 +107,8 @@ Figura 03: Diagrama E-R da aplicação
 
 <a href="https://github.com/jthanlopes/SysGAP/wiki/Diagramas-de-casos-de-uso">Diagrama de casos de uso </a>
 
-### Considerações da banca anterior
+### Considerações da banca
+A seguir serão apresentadas as sugestões da banca anterior.
 Me. Angelo Gonçalves da Luz
 <br/>Documentar sistemas similares.
 
