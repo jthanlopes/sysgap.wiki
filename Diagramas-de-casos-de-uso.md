@@ -1,5 +1,5 @@
 # Diagramas de casos de uso
-A seguir serão apresentados os diagramas de casos de uso dessa aplicação. <br/><br/>
+A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
 Na figura 01 será apresentado os casos de uso do usuário empresa (agências, produtoras ou outras empresas).
 ![logo](http://image.prntscr.com/image/ac84a32e89c4416480f01366c406ddb8.png)
 Figura 01: Casos de uso da empresa
