@@ -10,4 +10,4 @@ Figura 02: Casos de uso do freelancer
 
 Casos de uso do administrador.
 ![logo](http://image.prntscr.com/image/c9d52fd00a1846d6a4baffe303347fd1.png)
-Figura 03: Casos de uso do administrador
+<br/>Figura 03: Casos de uso do administrador
