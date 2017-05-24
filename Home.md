@@ -75,7 +75,7 @@ O projeto possui os seguintes requisitos não funcionais:
 ### **Tecnologias**
 A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
-**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. 
+**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Na figura 01 será mostrada parte da interface gráfica do SmartGit.
 
 ![logo](http://i.imgur.com/4PyYp1J.png)
 Figura 01: Tela do SmartGit (ferramenta gráfica para controle de versão com o Git)
@@ -84,8 +84,6 @@ Figura 01: Tela do SmartGit (ferramenta gráfica para controle de versão com o 
 <br/><br/>**Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp.
 <br/><br/>**Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP.
 <br/><br/>**Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. 
-
-
 
 ### **Funcionamento do sistema de avaliação**
 
@@ -96,7 +94,7 @@ A aplicação terá um sistema de avaliação do tipo “estrela”, que contar�
 **Avaliação feita pelos _freelancers_:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
 
 ### Organograma de ideias
-Foi utilizado o site mindmeister.com para representar as principais ideias do projeto.
+Na figura 02 é feita uma representação das principais ideias do projeto, através de um organograma de ideias. Foi utilizado o site mindmeister.com para criar o organograma.
 ![logo](http://i.imgur.com/MlwfgNc.png)
 Figura 02: Organograma com as principais ideias do projeto
 ### Diagramas
