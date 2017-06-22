@@ -122,17 +122,17 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
 :---------------------:|:-------:|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
  Elaborar ideias para o projeto                |V|V|V||||||||||
  Definir tecnologias que serão utilizadas      |V|V|V|V|||||||||
- Estudar tecnologias que serão utilizadas      |V|V|V|V|O|||||||
+ Estudar tecnologias que serão utilizadas      |V|V|V|V|V|V|O|||||
  Estudar sistemas semelhantes                  |V|V|V|V|||||||||
- Construir diagrama E-R                        |||V|V|O||||||||
- Implementar base de dados                     ||||V|O||||||||
+ Construir diagrama E-R                        |||V|V|V||||||||
+ Implementar base de dados                     ||||V|V||||||||
  Preparar a estrutura de desenvolvimento       |||V|V|||||||||
- Implementar CRUD de administrador             ||||V|O||||||||
- Implementar CRUD de freelancer                |||||O|X|||||||
- Implementar CRUD de agência e produtora       |||||O|X|||||||
+ Implementar CRUD de administrador             ||||V|V|V|||||||
+ Implementar CRUD de freelancer                |||||V|V|||||||
+ Implementar CRUD de agência e produtora       |||||V|V|||||||
  Implementar funcionalidades                   ||||||X|X|X|X|X|||
  Fazer testes no sistema                       ||||||||||X|X||
- Organizar wiki do projeto                     |V|V|V|V|O|X|X|X|X|X|X|X|
+ Organizar wiki do projeto                     |V|V|V|V|V|V|X|X|X|X|X|X|
 
 Legenda:
 * X : Em Espera 
