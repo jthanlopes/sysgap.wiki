@@ -75,10 +75,10 @@ O projeto possui os seguintes requisitos não funcionais:
 ### **Tecnologias**
 A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
-**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Na figura 01 será mostrada parte da interface gráfica do SmartGit.
+**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (figura 01) que é uma ferramenta gráfica para controle de versão com o Git.
 
 ![logo](http://i.imgur.com/4PyYp1J.png)
-Figura 01: Tela do SmartGit (ferramenta gráfica para controle de versão com o Git)
+Figura 01: Tela do SmartGit
 <br/><br/>
 **Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
 <br/><br/>**Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp.
