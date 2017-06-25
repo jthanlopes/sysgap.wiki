@@ -129,8 +129,8 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
  Preparar a estrutura de desenvolvimento       |||V|V|||||||||
  Implementar CRUD de administrador             ||||V|V|V|||||||
  Implementar CRUD de freelancer                |||||V|V|||||||
- Implementar CRUD de agência e produtora       |||||V|V|||||||
- Implementar funcionalidades                   ||||||X|X|X|X|X|||
+ Implementar CRUD de agência e produtora       |||||V|V|O||||||
+ Implementar funcionalidades                   |||||||O|X|X|X|||
  Fazer testes no sistema                       ||||||||||X|X||
  Organizar wiki do projeto                     |V|V|V|V|V|V|X|X|X|X|X|X|
 
