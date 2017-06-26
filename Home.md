@@ -10,7 +10,13 @@
 ______
 
 ### **Motivação / Justificativa**
-Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias ou para freelancers. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não existem sistemas que cadastrem e gerenciem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outro motivação para a criação desse sistema é o mercado de _freelancers_, que vem crescendo gradativamente. Os profissionais liberais são os que melhor se adaptam a um modelo sem vínculos formais, e onde a qualidade do trabalho, o cumprimento de prazos e a aposta constante na aquisição de novas competências são as principais ferramentas para se manter no mercado. Um levantamento realizado pelo Freelancer.com, aponta que o Brasil já é o 6º país com o maior número de profissionais _freelancer_ dentro da sua base de usuários. São mais de 640 mil profissionais brasileiros cadastrados e trabalhando para empresas em países como Estado Unidos, Reino Unido, Austrália e companhias locais. O que justifica a necessidade de o País se adaptar aos novos tempos e modelo de trabalhos.
+Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias ou para freelancers. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não existem sistemas que cadastrem e gerenciem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outro motivação para a criação desse sistema é o mercado de _freelancers_, que vem crescendo gradativamente. Os profissionais liberais são os que melhor se adaptam a um modelo sem vínculos formais, e onde a qualidade do trabalho, o cumprimento de prazos e a aposta constante na aquisição de novas competências são as principais ferramentas para se manter no mercado. Um levantamento realizado pelo Freelancer.com, aponta que o Brasil já é o 6º país com o maior número de profissionais _freelancer_ dentro da sua base de usuários. São mais de 640 mil profissionais brasileiros cadastrados e trabalhando para empresas em países como Estado Unidos, Reino Unido, Austrália e companhias locais. O que justifica a necessidade de o País se adaptar aos novos tempos e modelo de trabalhos. As figuras 01 e 02 apresentam algumas estatísticas.
+
+![logo](http://i.imgur.com/RVqZSso.jpg)
+Figura 01: Estatísticas (Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
+
+![logo](http://i.imgur.com/G3JMQ1i.jpg)
+Figura 02: Estatísticas (Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
 ### **Objetivo Geral**
 Implementar uma aplicação web para cadastro e gerenciamento de agências, produtoras, _freelancers_ e _jobs_. 
@@ -75,10 +81,10 @@ O projeto possui os seguintes requisitos não funcionais:
 ### **Tecnologias**
 A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
-**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (figura 01) que é uma ferramenta gráfica para controle de versão com o Git.
+**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (figura 03) que é uma ferramenta gráfica para controle de versão com o Git.
 
 ![logo](http://i.imgur.com/4PyYp1J.png)
-Figura 01: Tela do SmartGit
+Figura 03: Tela do SmartGit
 <br/><br/>
 **Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
 <br/><br/>**Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: Bootstrap, HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp (automatizador de tarefas), Bower (gerenciador de componentes que contenham HTML, CSS, JavaScript, fontes ou arquivos de imagem).
@@ -87,13 +93,13 @@ Figura 01: Tela do SmartGit
 
 ### **Sistemas similares**
 
-Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (figura 02) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (figura 03) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
+Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (figura 05) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
 
 ![logo](http://i.imgur.com/OrHMSLU.jpg)
-Figura 02: Workana (Link: https://www.workana.com/pt)
+Figura 04: Workana (Link: https://www.workana.com/pt)
 
 ![logo](http://i.imgur.com/uEF8TCb.jpg)
-Figura 03: Freelancer (Link: https://www.freelancer.com/)
+Figura 05: Freelancer (Link: https://www.freelancer.com/)
 
 ### **Funcionamento do sistema de avaliação**
 
@@ -104,14 +110,14 @@ A aplicação terá um sistema de avaliação do tipo “estrela”, que contar�
 **Avaliação feita pelos _freelancers_:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
 
 ### Organograma de ideias
-Na figura 04 é feita uma representação das principais ideias do projeto, através de um organograma de ideias. Foi utilizado o site mindmeister.com para criar o organograma.
+Na figura 06 é feita uma representação das principais ideias do projeto, através de um organograma de ideias. Foi utilizado o site mindmeister.com para criar o organograma.
 ![logo](http://i.imgur.com/IWy8ZSM.jpg)
-Figura 04: Organograma com as principais ideias do projeto
+Figura 06: Organograma com as principais ideias do projeto
 ### Diagramas
 A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da aplicação.
 
 ![logo](http://i.imgur.com/K7KgIqJ.png)
-Figura 05: Diagrama E-R da aplicação
+Figura 07: Diagrama E-R da aplicação
 
 <a href="https://github.com/jthanlopes/SysGAP/wiki/Diagramas-de-casos-de-uso">Diagrama de casos de uso </a>
 
