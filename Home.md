@@ -85,6 +85,16 @@ Figura 01: Tela do SmartGit
 <br/><br/>**Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP.
 <br/><br/>**Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. 
 
+### **Sistemas semelhantes**
+
+Como sistemas semelhantes irei apresentar
+
+![logo](http://i.imgur.com/OrHMSLU.jpg)
+Figura 02: Workana
+
+![logo](http://i.imgur.com/uEF8TCb.jpg)
+Figura 03: Freelancer
+
 ### **Funcionamento do sistema de avaliação**
 
 A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
@@ -94,14 +104,14 @@ A aplicação terá um sistema de avaliação do tipo “estrela”, que contar�
 **Avaliação feita pelos _freelancers_:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
 
 ### Organograma de ideias
-Na figura 02 é feita uma representação das principais ideias do projeto, através de um organograma de ideias. Foi utilizado o site mindmeister.com para criar o organograma.
-![logo](http://i.imgur.com/MlwfgNc.png)
-Figura 02: Organograma com as principais ideias do projeto
+Na figura 04 é feita uma representação das principais ideias do projeto, através de um organograma de ideias. Foi utilizado o site mindmeister.com para criar o organograma.
+![logo](http://i.imgur.com/IWy8ZSM.jpg)
+Figura 04: Organograma com as principais ideias do projeto
 ### Diagramas
 A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da aplicação.
 
 ![logo](http://i.imgur.com/K7KgIqJ.png)
-Figura 03: Diagrama E-R da aplicação
+Figura 05: Diagrama E-R da aplicação
 
 <a href="https://github.com/jthanlopes/SysGAP/wiki/Diagramas-de-casos-de-uso">Diagrama de casos de uso </a>
 
