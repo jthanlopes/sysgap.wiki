@@ -94,7 +94,6 @@ Figura 03: Tela do SmartGit
 <br/><br/>**Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. 
 
 ### **Sistemas similares**
-
 Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (figura 05) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
 
 ![logo](http://i.imgur.com/OrHMSLU.jpg)
@@ -104,7 +103,6 @@ Figura 04: Workana (Link: https://www.workana.com/pt)
 Figura 05: Freelancer (Link: https://www.freelancer.com/)
 
 ### **Funcionamento do sistema de avaliação**
-
 A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
 
 **Avaliação feita pelas agências e produtoras:** pontualidade, conhecimentos, trabalho em equipe, você recomendaria esse freela?
@@ -121,10 +119,20 @@ A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da ap
 ![logo](http://i.imgur.com/K7KgIqJ.png)
 Figura 07: Diagrama E-R da aplicação
 
-<a href="https://github.com/jthanlopes/SysGAP/wiki/Diagramas-de-casos-de-uso">Diagrama de casos de uso </a>
+# Diagramas de casos de uso
+A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
+Na figura 01 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas).
+![logo](http://i.imgur.com/f9hCp7Q.jpg)
+Figura 01: Casos de uso da empresa
+<br><br><br>
+Na figura 02 serão apresentados os casos de uso do usuário freelancer.
+![logo](http://i.imgur.com/0KmKrAo.jpg)
+Figura 02: Casos de uso do freelancer
+<br><br><br>
+Na figura 03 serão apresentados os casos de uso do usuário administrador.
+![logo](http://i.imgur.com/wlI0R8S.jpg)<br/>Figura 03: Casos de uso do administrador
 
 ### Telas do sistema
-
 A seguir serão apresentadas algumas telas do sistema.
 
 A figura 08 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
