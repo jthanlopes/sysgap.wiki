@@ -110,12 +110,13 @@ A aplicação terá um sistema de avaliação do tipo “estrela”, que contar�
 **Avaliação feita pelos _freelancers_:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
 
 ### Organograma de ideias
-Na figura 06 é feita uma representação das principais ideias do projeto, através de um organograma de ideias. Foi utilizado o site mindmeister.com para criar o organograma.
+Na figura 06 é feita uma representação das principais ideias do projeto, através de um organograma de ideias.
 ![logo](http://i.imgur.com/IWy8ZSM.jpg)
 Figura 06: Organograma com as principais ideias do projeto
 ### Diagramas
-A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da aplicação.
+A seguir serão apresentados o diagrama E-R (figura 07 )e os diagramas de casos de uso (figuras 08, 09 e 10) da aplicação.
 
+No diagrama E-R (entidade-relacionamento) temos 3 tabelas de usuários, que são: administrador, _freelancer_ e empresa. O usuário administrador faz o cadastro de notícias, conhecimentos e itens de avaliação. A tabela conhecimento também está ligada a empresa e _freelancer_, caso um desses possua um conhecimento que não esteja disponível, eles poderão cadastrar novos conhecimentos, mas esses conhecimentos só aparecerão para o usuário que cadastrou. A empresa cria um _job_  que pode ter conhecimentos necessários ligados a ele, esse _job_ pode ser atribuído a um ou muitos _freelancers _ ou a um grupo deles. Além destas existem outras 3 tabelas principais: pagamento, mensagem e avaliação, que são responsáveis pela maior parte das funcionalidades do sistema e interação entre os usuários.
 ![logo](http://i.imgur.com/K7KgIqJ.png)
 Figura 07: Diagrama E-R da aplicação
 
