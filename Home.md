@@ -14,11 +14,11 @@ Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para
 
 A figura 01 mostra um pouco do perfil desses profissionais.
 ![logo](http://i.imgur.com/RVqZSso.jpg)<br>
-Figura 01: Estatísticas (Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
+Figura 01: Perfil do _freelancer_(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
 A figura 02 mostra a porcentagem desses profissionais por estado.
 ![logo](http://i.imgur.com/G3JMQ1i.jpg)<br>
-Figura 02: Estatísticas (Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
+Figura 02: Porcentagem de _freelancers_ por estado(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
 ### **Objetivo Geral**
 Implementar uma aplicação web para cadastro e gerenciamento de agências, produtoras, _freelancers_ e _jobs_. 
