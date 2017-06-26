@@ -123,6 +123,30 @@ Figura 07: Diagrama E-R da aplicação
 
 <a href="https://github.com/jthanlopes/SysGAP/wiki/Diagramas-de-casos-de-uso">Diagrama de casos de uso </a>
 
+### Telas do sistema
+
+A seguir serão apresentadas algumas telas do sistema.
+
+A figura 08 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
+
+![logo](http://i.imgur.com/vCGWwqh.jpg)
+Figura 08: _Dashboard_ do administrador
+
+A figura 09 é a listagem dos administradores, existe um botão superior para adicionar um novo administrador, no conteúdo central da página ficam os dados dos administradores, um campo de pesquisa de administradores (pesquisa feita pelo nome), ver lista dos inativos, também existe a opção de editar o perfil (somente para o administrador logado), para os outros administradores só é possível fazer a exclusão lógica.
+
+![logo](http://i.imgur.com/y1DBA0o.jpg)
+Figura 09: Lista de administradores ativos
+
+A figura 10 mostra a listagem dos administradores inativos, nessa tela também é possível adicionar uma novo administrador, pode-se editar o perfil de um administrador inativo, e pode-se também ativar um usuário. E também existe um campo de pesquisa, que irá procurar pelo nome dos administradores inativos.
+
+![logo](http://i.imgur.com/M0x6h2V.jpg)
+Figura 10: Lista de administradores inativos
+
+A figura 11 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
+
+![logo](http://i.imgur.com/qqjb5AX.jpg)
+Figura 11: Registro de administradores
+
 ### Considerações da banca
 A seguir serão apresentadas as sugestões da banca anterior.
 
