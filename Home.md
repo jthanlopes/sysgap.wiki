@@ -119,41 +119,41 @@ A seguir serão apresentados o diagrama E-R e os diagramas de casos de uso da ap
 ![logo](http://i.imgur.com/K7KgIqJ.png)
 Figura 07: Diagrama E-R da aplicação
 
-# Diagramas de casos de uso
+### Diagramas de casos de uso
 A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
-Na figura 01 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas).
+Na figura 08 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas).
 ![logo](http://i.imgur.com/f9hCp7Q.jpg)
-Figura 01: Casos de uso da empresa
+Figura 08: Casos de uso da empresa
 <br><br><br>
-Na figura 02 serão apresentados os casos de uso do usuário freelancer.
+Na figura 09 serão apresentados os casos de uso do usuário freelancer.
 ![logo](http://i.imgur.com/0KmKrAo.jpg)
-Figura 02: Casos de uso do freelancer
+Figura 09: Casos de uso do freelancer
 <br><br><br>
-Na figura 03 serão apresentados os casos de uso do usuário administrador.
-![logo](http://i.imgur.com/wlI0R8S.jpg)<br/>Figura 03: Casos de uso do administrador
+Na figura 10 serão apresentados os casos de uso do usuário administrador.
+![logo](http://i.imgur.com/wlI0R8S.jpg)<br/>Figura 10: Casos de uso do administrador
 
 ### Telas do sistema
 A seguir serão apresentadas algumas telas do sistema.
 
-A figura 08 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
+A figura 11 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
 
 ![logo](http://i.imgur.com/vCGWwqh.jpg)
-Figura 08: _Dashboard_ do administrador
+Figura 11: _Dashboard_ do administrador
 
-A figura 09 é a listagem dos administradores, existe um botão superior para adicionar um novo administrador, no conteúdo central da página ficam os dados dos administradores, um campo de pesquisa de administradores (pesquisa feita pelo nome), ver lista dos inativos, também existe a opção de editar o perfil (somente para o administrador logado), para os outros administradores só é possível fazer a exclusão lógica.
+A figura 12 é a listagem dos administradores, existe um botão superior para adicionar um novo administrador, no conteúdo central da página ficam os dados dos administradores, um campo de pesquisa de administradores (pesquisa feita pelo nome), ver lista dos inativos, também existe a opção de editar o perfil (somente para o administrador logado), para os outros administradores só é possível fazer a exclusão lógica.
 
 ![logo](http://i.imgur.com/y1DBA0o.jpg)
-Figura 09: Lista de administradores ativos
+Figura 12: Lista de administradores ativos
 
-A figura 10 mostra a listagem dos administradores inativos, nessa tela também é possível adicionar uma novo administrador, pode-se editar o perfil de um administrador inativo, e pode-se também ativar um usuário. E também existe um campo de pesquisa, que irá procurar pelo nome dos administradores inativos.
+A figura 13 mostra a listagem dos administradores inativos, nessa tela também é possível adicionar uma novo administrador, pode-se editar o perfil de um administrador inativo, e pode-se também ativar um usuário. E também existe um campo de pesquisa, que irá procurar pelo nome dos administradores inativos.
 
 ![logo](http://i.imgur.com/M0x6h2V.jpg)
-Figura 10: Lista de administradores inativos
+Figura 13: Lista de administradores inativos
 
-A figura 11 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
+A figura 14 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
 
 ![logo](http://i.imgur.com/qqjb5AX.jpg)
-Figura 11: Registro de administradores
+Figura 14: Registro de administradores
 
 ### Considerações da banca
 A seguir serão apresentadas as sugestões da banca anterior.
