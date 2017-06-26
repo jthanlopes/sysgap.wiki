@@ -129,7 +129,7 @@ Na figura 09 serão apresentados os casos de uso do usuário freelancer, o usuá
 ![logo](http://i.imgur.com/0KmKrAo.jpg?1)
 Figura 09: Casos de uso do freelancer
 
-Na figura 10 serão apresentados os casos de uso do usuário administrador.
+Na figura 10 serão apresentados os casos de uso do usuário administrador. Existe um administrador principal para cadastrar outros administradores, os administradores podem fazer o cadastro de conhecimentos e de conteúdos, analisar denúncias de usuários, podendo responder ao usuários denunciante e/ou bloquear o usuário denunciado, podendo também gerar e visualizar gráficos e relatórios.
 ![logo](http://i.imgur.com/wlI0R8S.jpg?1)
 Figura 10: Casos de uso do administrador
 
