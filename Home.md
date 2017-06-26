@@ -87,10 +87,10 @@ Figura 01: Tela do SmartGit
 
 ### **Sistemas similares**
 
-Irei apresentar dois sistemas similares, o <a href="https://www.workana.com/pt">Workana</a> e o <a href="https://www.freelancer.com/">Freelancer</a>
+Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (figura 02) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (figura 03) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
 
 ![logo](http://i.imgur.com/OrHMSLU.jpg)
-Figura 03: Workana (Link: https://www.workana.com/pt)
+Figura 02: Workana (Link: https://www.workana.com/pt)
 
 ![logo](http://i.imgur.com/uEF8TCb.jpg)
 Figura 03: Freelancer (Link: https://www.freelancer.com/)
