@@ -85,15 +85,15 @@ Figura 01: Tela do SmartGit
 <br/><br/>**Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP.
 <br/><br/>**Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. 
 
-### **Sistemas semelhantes**
+### **Sistemas similares**
 
-Como sistemas semelhantes irei apresentar
+Irei apresentar dois sistemas similares, o <a href="https://www.workana.com/pt">Workana</a> e o <a href="https://www.freelancer.com/">Freelancer</a>
 
 ![logo](http://i.imgur.com/OrHMSLU.jpg)
-Figura 02: Workana
+Figura 03: Workana (Link: https://www.workana.com/pt)
 
 ![logo](http://i.imgur.com/uEF8TCb.jpg)
-Figura 03: Freelancer
+Figura 03: Freelancer (Link: https://www.freelancer.com/)
 
 ### **Funcionamento do sistema de avaliação**
 
