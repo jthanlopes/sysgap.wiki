@@ -121,7 +121,7 @@ Figura 07: Diagrama E-R da aplicação
 
 ### Diagramas de casos de uso
 A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
-Na figura 08 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas).
+Na figura 08 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas), o usuário empresa cria a conta e precisa confirmar o e-mail para logar, pode gerenciar o perfil, pesquisar por usuários, visualizar perfis, criar, editar e finalizar os _jobs_, fazendo o pagamento e avaliação dos usuários envolvidos. 
 ![logo](http://i.imgur.com/f9hCp7Q.jpg)
 Figura 08: Casos de uso da empresa
 <br><br><br>
@@ -150,7 +150,7 @@ A figura 13 mostra a listagem dos administradores inativos, nessa tela também �
 ![logo](http://i.imgur.com/M0x6h2V.jpg)
 Figura 13: Lista de administradores inativos
 
-A figura 14 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
+A figura 14 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
 
 ![logo](http://i.imgur.com/qqjb5AX.jpg)
 Figura 14: Registro de administradores
