@@ -9,21 +9,22 @@
 **Orientador:** Prof. Me. Ângelo Gonçalves da Luz </br>
 ______
 
-### **Motivação / Justificativa**
-Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias ou para freelancers. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não existem sistemas que cadastrem e gerenciem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outro motivação para a criação desse sistema é o mercado de _freelancers_, que vem crescendo gradativamente. Os profissionais liberais são os que melhor se adaptam a um modelo sem vínculos formais, e onde a qualidade do trabalho, o cumprimento de prazos e a aposta constante na aquisição de novas competências são as principais ferramentas para se manter no mercado. Um levantamento realizado pelo Freelancer.com, aponta que o Brasil já é o 6º país com o maior número de profissionais _freelancer_ dentro da sua base de usuários. São mais de 640 mil profissionais brasileiros cadastrados e trabalhando para empresas em países como Estado Unidos, Reino Unido, Austrália e companhias locais. O que justifica a necessidade de o País se adaptar aos novos tempos e modelo de trabalhos. As figuras 01 e 02 apresentam algumas estatísticas.
+### **1. Introdução**
+#### **1.1 Motivação / Justificativa**
+Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias ou para freelancers. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não existem sistemas que cadastrem e gerenciem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outro motivação para a criação desse sistema é o mercado de _freelancers_, que vem crescendo gradativamente. Os profissionais liberais são os que melhor se adaptam a um modelo sem vínculos formais, e onde a qualidade do trabalho, o cumprimento de prazos e a aposta constante na aquisição de novas competências são as principais ferramentas para se manter no mercado. Um levantamento realizado pelo Freelancer.com, aponta que o Brasil já é o 6º país com o maior número de profissionais _freelancer_ dentro da sua base de usuários. São mais de 640 mil profissionais brasileiros cadastrados e trabalhando para empresas em países como Estado Unidos, Reino Unido, Austrália e companhias locais. O que justifica a necessidade de o País se adaptar aos novos tempos e modelo de trabalhos. As Figuras 01 e 02 apresentam algumas estatísticas.
 
-A figura 01 mostra um pouco do perfil desses profissionais.
+A Figura 01 mostra um pouco do perfil desses profissionais.
 ![logo](http://i.imgur.com/RVqZSso.jpg)<br>
 Figura 01: Perfil do _freelancer_(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
-A figura 02 mostra a porcentagem desses profissionais por estado.
+A Figura 02 mostra a porcentagem desses profissionais por estado.
 ![logo](http://i.imgur.com/G3JMQ1i.jpg)<br>
 Figura 02: Porcentagem de _freelancers_ por estado(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
-### **Objetivo Geral**
+#### **1.2 Objetivo Geral**
 Implementar uma aplicação web para cadastro e gerenciamento de agências, produtoras, _freelancers_ e _jobs_. 
 
-### **Objetivos Específicos** 
+#### **1.3 Objetivos Específicos** 
 Para alcançar o objetivo geral do trabalho, os seguintes objetivos específicos foram levantados:
 * Pesquisar sistemas semelhantes;
 * Elaborar o cronograma da aplicação;
@@ -37,12 +38,15 @@ Para alcançar o objetivo geral do trabalho, os seguintes objetivos específicos
 * Manter a wiki atualizada.
 * Desenvolver o artigo.
 
-### **Levantamento dos Requisitos**
+#### **1.4 Levantamento dos Requisitos**
 As técnicas usadas no levantamento de requisitos foram:
 * _Brainstorming_;
 * Análise de sistemas existentes.
 
-### **Requisitos Funcionais**
+### **2. Referencial Teórico**
+
+### **3. Projeto de Sistema**
+#### **3.1 Requisitos Funcionais**
 O projeto possui os seguintes requisitos funcionais:
 * [RF001] - CRUD de agências;
 * [RF002] - CRUD de produtoras;
@@ -64,7 +68,7 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF018] - Sistema de relatórios;
 * [RF019] - Sistema de gráficos.
 
-### **Requisitos Não Funcionais**
+#### **3.2 Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
 * [RNF001] - Login com redes sociais;
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
@@ -80,10 +84,10 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF012] - Na home também serão mostrados as notícias cadastradas listadas por cidade;
 * [RNF013] - Utilizar API para pegar informações do endereço do usuário.
 
-### **Tecnologias**
+#### **3.3 Tecnologias**
 A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
-**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (figura 03) que é uma ferramenta gráfica para controle de versão com o Git.
+**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (Figura 03) que é uma ferramenta gráfica para controle de versão com o Git.
 
 ![logo](http://i.imgur.com/4PyYp1J.png)
 Figura 03: Tela do SmartGit
@@ -94,7 +98,7 @@ Figura 03: Tela do SmartGit
 <br/><br/>**Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. 
 
 ### **Sistemas similares**
-Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (figura 05) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
+Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (Figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 05) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
 
 ![logo](http://i.imgur.com/OrHMSLU.jpg)
 Figura 04: Workana (Link: https://www.workana.com/pt)
@@ -102,57 +106,58 @@ Figura 04: Workana (Link: https://www.workana.com/pt)
 ![logo](http://i.imgur.com/uEF8TCb.jpg)
 Figura 05: Freelancer (Link: https://www.freelancer.com/)
 
-### **Funcionamento do sistema de avaliação**
+#### **3.4 Funcionamento do sistema de avaliação**
 A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
 
 **Avaliação feita pelas agências e produtoras:** pontualidade, conhecimentos, trabalho em equipe, você recomendaria esse freela?
 
 **Avaliação feita pelos _freelancers_:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
 
-### Organograma de ideias
-Na figura 06 é feita uma representação das principais ideias do projeto, através de um organograma de ideias.
+#### **3.5 Organograma de ideias**
+Na Figura 06 é feita uma representação das principais ideias do projeto, através de um organograma de ideias.
 ![logo](http://i.imgur.com/IWy8ZSM.jpg)
 Figura 06: Organograma com as principais ideias do projeto
-### Diagramas
-A seguir serão apresentados o diagrama E-R (figura 07 )e os diagramas de casos de uso (figuras 08, 09 e 10) da aplicação.
+#### **3.6 Diagramas**
+A seguir serão apresentados o diagrama E-R (Figura 07 )e os diagramas de casos de uso (Figuras 08, 09 e 10) da aplicação.
 
+##### **3.6.1 Diagrama E-R da aplicação**
 No diagrama E-R (entidade-relacionamento) temos 3 tabelas de usuários, que são: administrador, _freelancer_ e empresa. O usuário administrador faz o cadastro de notícias, conhecimentos e itens de avaliação. A tabela conhecimento também está ligada a empresa e _freelancer_, caso um desses possua um conhecimento que não esteja disponível, eles poderão cadastrar novos conhecimentos, mas esses conhecimentos só aparecerão para o usuário que cadastrou. A empresa cria um _job_  que pode ter conhecimentos necessários ligados a ele, esse _job_ pode ser atribuído a um ou muitos _freelancers _ ou a um grupo deles. Além destas existem outras 3 tabelas principais: pagamento, mensagem e avaliação, que são responsáveis pela maior parte das funcionalidades do sistema e interação entre os usuários.
 ![logo](http://i.imgur.com/K7KgIqJ.png)
 Figura 07: Diagrama E-R da aplicação
 
-### Diagramas de casos de uso
+#### **3.6.2 Diagramas de casos de uso**
 A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
-Na figura 08 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas), o usuário empresa cria a conta e precisa confirmar o e-mail para logar, pode gerenciar o perfil, pesquisar por usuários, visualizar perfis, criar, editar e finalizar os _jobs_, fazendo o pagamento (precisa logar no PagSeguro) e avaliação dos usuários envolvidos. 
+Na Figura 08 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas), o usuário empresa cria a conta e precisa confirmar o e-mail para logar, pode gerenciar o perfil, pesquisar por usuários, visualizar perfis, criar, editar e finalizar os _jobs_, fazendo o pagamento (precisa logar no PagSeguro) e avaliação dos usuários envolvidos. 
 ![logo](http://i.imgur.com/f9hCp7Q.jpg?1)
 Figura 08: Casos de uso da empresa
 
-Na figura 09 serão apresentados os casos de uso do usuário freelancer, o usuário freelancer também precisa confirmar o e-mail após o cadastro, pode gerenciar sua página de perfil, colocando conhecimentos, experiências e postando notícias e eventos, ao término de um _job_ ele deve avaliar a agência ou produtora, e receber pelo _job_, também sendo necessário logar na conta do PagSeguro, além disso, ele pode criar e gerenciar grupos de _freelancer_ para _jobs_ maiores.
+Na Figura 09 serão apresentados os casos de uso do usuário freelancer, o usuário freelancer também precisa confirmar o e-mail após o cadastro, pode gerenciar sua página de perfil, colocando conhecimentos, experiências e postando notícias e eventos, ao término de um _job_ ele deve avaliar a agência ou produtora, e receber pelo _job_, também sendo necessário logar na conta do PagSeguro, além disso, ele pode criar e gerenciar grupos de _freelancer_ para _jobs_ maiores.
 ![logo](http://i.imgur.com/0KmKrAo.jpg?1)
 Figura 09: Casos de uso do freelancer
 
-Na figura 10 serão apresentados os casos de uso do usuário administrador. Existe um administrador principal para cadastrar outros administradores, os administradores podem fazer o cadastro de conhecimentos e de conteúdos, analisar denúncias de usuários, podendo responder ao usuários denunciante e/ou bloquear o usuário denunciado, podendo também gerar e visualizar gráficos e relatórios.
+Na Figura 10 serão apresentados os casos de uso do usuário administrador. Existe um administrador principal para cadastrar outros administradores, os administradores podem fazer o cadastro de conhecimentos e de conteúdos, analisar denúncias de usuários, podendo responder ao usuários denunciante e/ou bloquear o usuário denunciado, podendo também gerar e visualizar gráficos e relatórios.
 ![logo](http://i.imgur.com/wlI0R8S.jpg?1)
 Figura 10: Casos de uso do administrador
 
-### Telas do sistema
+#### **3.7 Telas do sistema**
 A seguir serão apresentadas algumas telas do sistema.
 
-A figura 11 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
+A Figura 11 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
 
 ![logo](http://i.imgur.com/vCGWwqh.jpg)
 Figura 11: _Dashboard_ do administrador
 
-A figura 12 é a listagem dos administradores, existe um botão superior para adicionar um novo administrador, no conteúdo central da página ficam os dados dos administradores, um campo de pesquisa de administradores (pesquisa feita pelo nome), ver lista dos inativos, também existe a opção de editar o perfil (somente para o administrador logado), para os outros administradores só é possível fazer a exclusão lógica.
+A Figura 12 é a listagem dos administradores, existe um botão superior para adicionar um novo administrador, no conteúdo central da página ficam os dados dos administradores, um campo de pesquisa de administradores (pesquisa feita pelo nome), ver lista dos inativos, também existe a opção de editar o perfil (somente para o administrador logado), para os outros administradores só é possível fazer a exclusão lógica.
 
 ![logo](http://i.imgur.com/y1DBA0o.jpg)
 Figura 12: Lista de administradores ativos
 
-A figura 13 mostra a listagem dos administradores inativos, nessa tela também é possível adicionar uma novo administrador, pode-se editar o perfil de um administrador inativo, e pode-se também ativar um usuário. E também existe um campo de pesquisa, que irá procurar pelo nome dos administradores inativos.
+A Figura 13 mostra a listagem dos administradores inativos, nessa tela também é possível adicionar uma novo administrador, pode-se editar o perfil de um administrador inativo, e pode-se também ativar um usuário. E também existe um campo de pesquisa, que irá procurar pelo nome dos administradores inativos.
 
 ![logo](http://i.imgur.com/M0x6h2V.jpg)
 Figura 13: Lista de administradores inativos
 
-A figura 14 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
+A Figura 14 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
 
 ![logo](http://i.imgur.com/qqjb5AX.jpg)
 Figura 14: Registro de administradores
