@@ -165,7 +165,7 @@ A Figura 14 é o formulário de registro de novos administradores, destaque para
 ![logo](http://i.imgur.com/qqjb5AX.jpg)
 Figura 14: Registro de administradores
 
-### Considerações da banca
+### **4. Considerações da banca**
 A seguir serão apresentadas as sugestões da banca anterior.
 
 Me. Angelo Gonçalves da Luz
@@ -174,7 +174,7 @@ Me. Angelo Gonçalves da Luz
 Gladimir Ceroni Catarino
 <br/>Correção no diagrama E-R.
 
-### **Cronograma**
+### **5. Cronograma**
 A seguir será apresentado o cronograma do projeto.
 _______
 
