@@ -48,6 +48,15 @@ A Figura 02 mostra a porcentagem desses profissionais por estado.
 ![logo](http://i.imgur.com/G3JMQ1i.jpg)<br>
 Figura 02: Porcentagem de _freelancers_ por estado(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
+#### **2.1 Sistemas similares**
+Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (Figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 05) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
+
+![logo](http://i.imgur.com/OrHMSLU.jpg)
+Figura 04: Workana (Link: https://www.workana.com/pt)
+
+![logo](http://i.imgur.com/uEF8TCb.jpg)
+Figura 05: Freelancer (Link: https://www.freelancer.com/)
+
 ### **3. Projeto de Sistema**
 #### **3.1 Requisitos Funcionais**
 O projeto possui os seguintes requisitos funcionais:
@@ -99,15 +108,6 @@ Figura 03: Tela do SmartGit
 <br/><br/>**3.3.3 Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: Bootstrap, HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp (automatizador de tarefas), Bower (gerenciador de componentes que contenham HTML, CSS, JavaScript, fontes ou arquivos de imagem).
 <br/><br/>**3.3.4 Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP.
 <br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. 
-
-### **Sistemas similares**
-Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (Figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 05) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
-
-![logo](http://i.imgur.com/OrHMSLU.jpg)
-Figura 04: Workana (Link: https://www.workana.com/pt)
-
-![logo](http://i.imgur.com/uEF8TCb.jpg)
-Figura 05: Freelancer (Link: https://www.freelancer.com/)
 
 #### **3.4 Funcionamento do sistema de avaliação**
 A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
