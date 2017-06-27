@@ -128,7 +128,7 @@ No diagrama E-R (entidade-relacionamento) temos 3 tabelas de usuários, que são
 ![logo](http://i.imgur.com/K7KgIqJ.png)
 Figura 07: Diagrama E-R da aplicação
 
-#### **3.6.2 Diagramas de casos de uso**
+##### **3.6.2 Diagramas de casos de uso**
 A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
 Na Figura 08 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas), o usuário empresa cria a conta e precisa confirmar o e-mail para logar, pode gerenciar o perfil, pesquisar por usuários, visualizar perfis, criar, editar e finalizar os _jobs_, fazendo o pagamento (precisa logar no PagSeguro) e avaliação dos usuários envolvidos. 
 ![logo](http://i.imgur.com/f9hCp7Q.jpg?1)
