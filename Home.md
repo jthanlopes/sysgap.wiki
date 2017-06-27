@@ -88,15 +88,15 @@ O projeto possui os seguintes requisitos não funcionais:
 #### **3.3 Tecnologias**
 A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
-**Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (Figura 03) que é uma ferramenta gráfica para controle de versão com o Git.
+**3.3.1 Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (Figura 03) que é uma ferramenta gráfica para controle de versão com o Git.
 
 ![logo](http://i.imgur.com/4PyYp1J.png)
 Figura 03: Tela do SmartGit
 <br/><br/>
-**Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
-<br/><br/>**Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: Bootstrap, HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp (automatizador de tarefas), Bower (gerenciador de componentes que contenham HTML, CSS, JavaScript, fontes ou arquivos de imagem).
-<br/><br/>**Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP.
-<br/><br/>**Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. 
+**3.3.2 Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
+<br/><br/>**3.3.3 Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: Bootstrap, HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp (automatizador de tarefas), Bower (gerenciador de componentes que contenham HTML, CSS, JavaScript, fontes ou arquivos de imagem).
+<br/><br/>**3.3.4 Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP.
+<br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC. 
 
 ### **Sistemas similares**
 Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (Figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 05) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
