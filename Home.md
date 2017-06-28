@@ -190,11 +190,22 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
  Implementar CRUD de administrador             ||||V|V|V|||||||
  Implementar CRUD de freelancer                |||||V|V|||||||
  Implementar CRUD de agência e produtora       |||||V|V|O||||||
- Implementar funcionalidades                   |||||||O|X|X|X|||
- Fazer testes no sistema                       ||||||||||X|X||
- Organizar wiki do projeto                     |V|V|V|V|V|V|X|X|X|X|X|X|
+ Fazer relatório                               ||||||V|||||||
+ Implementar funcionalidades                   |||||||O|X|X|X|X||
+ Fazer validações de formulários               |||||||O|||||| 
+ Confirmação de e-mail                         |||||||O|X|||||
+ Recuperação de senha                          |||||||O|X|||||
+ Página de perfil dos usuários                 ||||||||X|||||
+ Sistema de avaliação                          ||||||||X|||||
+ Troca de mensagens                            ||||||||X|X||||
+ Sistema de pagamentos                         ||||||||X|X||||
+ Fazer testes no sistema                       |||||||||||X||
+ Fazer artigo                                  ||||||||||X|X||
+ Organizar wiki do projeto                     |V|V|V|V|V|V|O|X|X|X|X|X|
 
 Legenda:
 * X : Em Espera 
 * O : Em Andamento 
 * V : Concluído 
+
+### **6. Referências** 
