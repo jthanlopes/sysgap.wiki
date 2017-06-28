@@ -190,7 +190,7 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
  Implementar CRUD de administrador             ||||V|V|V|||||||
  Implementar CRUD de freelancer                |||||V|V|||||||
  Implementar CRUD de agência e produtora       |||||V|V|O||||||
- Fazer relatório                               ||||||V|||||||
+ Fazer relatório                               |||||V|V|||||||
  Implementar funcionalidades                   |||||||O|X|X|X|X||
  Fazer validações de formulários               |||||||O|||||| 
  Confirmação de e-mail                         |||||||O|X|||||
