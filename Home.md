@@ -49,8 +49,9 @@ A Figura 02 mostra a porcentagem desses profissionais por estado, sendo a maior 
 Figura 02: Porcentagem de _freelancers_ por estado(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
 #### **2.1 Sistemas similares**
-Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (Figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 05) que possui cerca de 24 milhões de usuários cadastros e mais de 10 milhões de _jobs_ postados.
+Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (Figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 05) que possui cerca de 24 milhões de usuários cadastros no mundo e mais de 10 milhões de _jobs_ postados.
 
+O site Workana (Figura 04) possibilita procurar vagas ou criar projetos, na hora da criação do projeto ele pressupõe algum conhecimento do usuário, não havendo consultoria para clientes leigos. Existem muitos recursos que exigem pagamento para serem liberados, inclusive pagamento para destacar usuários. Existem filtros de pesquisa, mas eles poderiam ser mais detalhados. E no perfil do freelancer não aparecem muitas opções de cadastro. Como cliente, no perfil, não é possível identificar o tipo de empresa, nem possui um perfil detalhado de cliente.
 ![logo](http://i.imgur.com/OrHMSLU.jpg)
 Figura 04: Workana (Link: https://www.workana.com/pt)
 
