@@ -36,15 +36,15 @@ As técnicas usadas no levantamento de requisitos foram:
 * Análise de sistemas existentes.
 
 ### **2. Referencial Teórico**
-Os profissionais liberais são os que melhor se adaptam a um modelo sem vínculos formais, e onde a qualidade do trabalho, o cumprimento de prazos e a aposta constante na aquisição de novas competências são as principais ferramentas para se manter no mercado. Um levantamento realizado pelo Freelancer.com, aponta que o Brasil já é o 6º país com o maior número de profissionais _freelancer_ dentro da sua base de usuários. São mais de 640 mil profissionais brasileiros cadastrados e trabalhando para empresas em países como Estado Unidos, Reino Unido, Austrália e companhias locais. O que justifica a necessidade de o País se adaptar aos novos tempos e modelo de trabalhos.
+O mercado de _freelancers_ no Brasil tem crescido num ritmo muito acelerado. Segundo a Prolancer (2016), os profissionais liberais são os que melhor se adaptam a um modelo sem vínculos formais, e onde a qualidade do trabalho, o cumprimento de prazos e a aposta constante na aquisição de novas competências são as principais ferramentas para se manter no mercado. Um levantamento realizado pelo Freelancer.com (2016), aponta que o Brasil já é o 6º país com o maior número de profissionais _freelancer_ dentro da sua base de usuários. São mais de 640 mil profissionais brasileiros cadastrados e trabalhando para empresas em países como Estado Unidos, Reino Unido, Austrália e companhias locais. O que justifica a necessidade de o País se adaptar aos novos tempos e modelo de trabalhos.
 
-As Figuras 01 e 02 apresentam algumas estatísticas.
+As Figuras 01 e 02 apresentam algumas estatísticas levantadas pelo site aparelhoeletrico.com.
 
-A Figura 01 mostra um pouco do perfil desses profissionais.
+Na Figura 01 podemos ver que a predominância do sexo masculino na profissão, 67,6% são casados e 48,5% estão na facha etária de 25 a 34 anos.
 ![logo](http://i.imgur.com/RVqZSso.jpg)<br>
 Figura 01: Perfil do _freelancer_(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
-A Figura 02 mostra a porcentagem desses profissionais por estado.
+A Figura 02 mostra a porcentagem desses profissionais por estado, sendo a maior concentração no estado de São Paulo, seguido do Rio Grande do Sul e Rio de Janeiro, estando o maior público concentrado nas capitais dos estados.
 ![logo](http://i.imgur.com/G3JMQ1i.jpg)<br>
 Figura 02: Porcentagem de _freelancers_ por estado(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
