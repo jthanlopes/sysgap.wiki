@@ -201,7 +201,7 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
  Sistema de pagamentos                         ||||||||X|X||||
  Fazer testes no sistema                       |||||||||||X||
  Fazer artigo                                  ||||||||||X|X||
- Organizar wiki do projeto                     |V|V|V|V|V|V|O|X|X|X|X|X|
+ Organizar wiki do projeto                     |V|V|V|V|V|V|O|X|X|X|X||
 
 Legenda:
 * X : Em Espera 
