@@ -36,7 +36,8 @@ As técnicas usadas no levantamento de requisitos foram:
 * Análise de sistemas existentes.
 
 ### **2. Referencial Teórico**
-O mercado de _freelancers_ no Brasil tem crescido num ritmo muito acelerado. Segundo a Prolancer (2016), os profissionais liberais são os que melhor se adaptam a um modelo sem vínculos formais, e onde a qualidade do trabalho, o cumprimento de prazos e a aposta constante na aquisição de novas competências são as principais ferramentas para se manter no mercado. Um levantamento realizado pelo Freelancer.com (2016), aponta que o Brasil já é o 6º país com o maior número de profissionais _freelancer_ dentro da sua base de usuários. São mais de 640 mil profissionais brasileiros cadastrados e trabalhando para empresas em países como Estado Unidos, Reino Unido, Austrália e companhias locais. O que justifica a necessidade de o País se adaptar aos novos tempos e modelo de trabalhos.
+O principal diferencial do projeto é o foco que será dado as agências e produtoras, para alguns a principal diferença entre agência e produtora está no fato de fazer ou não mídia (agência). Ou que agência é aquela que pensa fora da caixa, buscando formas inovadoras de alcançar a atenção dos consumidores finais. Segundo Fabiano D'Agostinho (2012), a grande diferença entre agência e produtora está em dizer quem domina a interlocução com o cliente e, mais ainda, quem domina o conhecimento sobre o negócio do cliente/anunciante. Esta é uma tarefa das agências, que também podem, e deveriam, atuar como um _hub_ integrador de todas as produtoras, garantindo consistência e coerência nas entregas. Segundo o texto de Marina Gazzoni, as produtoras estão se tornando mais ativas no mercado, cerca de 70% do faturamento das produtoras ainda são provenientes de agências, mas algumas já atendem clientes diretamente, segundo Rene Sampaio (2016), as produtoras não substituem o papel das agências, mas podem ser mais atuantes do ponto de vista criativo e multiplicar as ideias.
+Sobre o mercado de _freelancers_, no Brasil ele tem crescido num ritmo muito acelerado. Segundo a Prolancer (2016), os profissionais liberais são os que melhor se adaptam a um modelo sem vínculos formais, e onde a qualidade do trabalho, o cumprimento de prazos e a aposta constante na aquisição de novas competências são as principais ferramentas para se manter no mercado. Um levantamento realizado pelo Freelancer.com (2016), aponta que o Brasil já é o 6º país com o maior número de profissionais _freelancer_ dentro da sua base de usuários. São mais de 640 mil profissionais brasileiros cadastrados e trabalhando para empresas em países como Estado Unidos, Reino Unido, Austrália e companhias locais. O que justifica a necessidade de o País se adaptar aos novos tempos e modelo de trabalhos.
 
 As Figuras 01 e 02 apresentam algumas estatísticas levantadas pelo site aparelhoeletrico.com.
 
@@ -208,8 +209,10 @@ Legenda:
 * X : Em Espera 
 * O : Em Andamento 
 * V : Concluído 
+### **6. Conclusões**
+Ao pesquisar temas para o TCC descobri 
 
-### **6. Referências** 
+### **7. Referências** 
 
 Laravel Documentation (2017). Disponível em: <https://laravel.com/docs/5.4/installation>. Acesso em 03 de março de 2017.
 
@@ -222,6 +225,10 @@ Freelancer é tendência no mercado mundial (2017). Disponível em: <https://cor
 Pesquisa sobre o freelancer brasileiro (2015). Disponível em: <http://tutano.trampos.co/5822-freelancer-brasileiro-2015/>. Acesso em 13 de junho de 2017.
 
 Pesquisa sobre o perfil do freelancer no Brasil (2017). Disponível em: <http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/>. Acesso em 18 de junho de 2017.
+
+Agência ou Produtora? Há espaço para todos (2012). Disponível em: <http://www.abradi.com.br/artigo-fabiano-dagostinho-agencia-ou-produtora-ha-espaco-para-todos/>. Acesso em 02 de julho de 2017.
+
+Marcas dispensam agências e vão direto a produtoras (2016). Disponível em: <http://economia.estadao.com.br/noticias/geral,marcas-dispensam-agencias-e-vao-direto-a-produtoras,10000006692>. Acesso em 02 de julho de 2017.
 
 
 
