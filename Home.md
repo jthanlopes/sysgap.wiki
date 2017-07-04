@@ -211,8 +211,9 @@ Legenda:
 * X : Em Espera 
 * O : Em Andamento 
 * V : Concluído 
+
 ### **6. Conclusões**
-Ao pesquisar temas para o TCC descobri 
+Com o estudo do tema  do TCC, conheci e entendi um pouco desse mercado de agências, produtoras e empresas de consultoria, ao conversar com muitas pessoas da área entendi as vantagens e desvantagens desses sistemas, e pude modelar o projeto para atender as necessidades dessas empresas e também dos _freelancers_ que são extremamente importantes nesse meio. Sobre o desenvolvimento do projeto, escolhi o Laravel como tecnologia principal por ser atualmente o mais utilizado no mercado e também por todas as facilidades que ele cria ao se programar, apesar que o _framework_ abstrai muito a programação, ele demanda muito estudo e empenho para não só criar um sistema, mas para criar o sistema da melhor forma possível. Os próximos passos são continuar estudando as tecnologias, implementando a aplicação, otimizando o código da melhor forma possível e incrementando a wiki conforme as necessidades que forem surgindo para o projeto.
 
 ### **7. Referências** 
 
