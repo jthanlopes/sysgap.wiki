@@ -43,7 +43,7 @@ Sobre o mercado de _freelancers_, no Brasil ele tem crescido num ritmo muito ace
 
 As Figuras 01 e 02 apresentam algumas estatísticas levantadas pelo site aparelhoeletrico.com.
 
-Na Figura 01 podemos ver que a predominância do sexo masculino na profissão, 67,6% são casados e 48,5% estão na facha etária de 25 a 34 anos.
+Na Figura 01 podemos ver que a predominância do sexo masculino na profissão, 67,6% são casados e 48,5% estão na faixa etária de 25 a 34 anos.
 ![logo](http://i.imgur.com/RVqZSso.jpg)<br>
 Figura 01: Perfil do _freelancer_(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
