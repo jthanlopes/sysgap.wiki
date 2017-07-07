@@ -52,7 +52,7 @@ A Figura 02 mostra a porcentagem desses profissionais por estado, sendo a maior 
 Figura 02: Porcentagem de _freelancers_ por estado(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
 #### **2.1 Sistemas similares**
-Existem dezenas de sites para cadastro de _freelancers_. Eu irei apresentar dois dos sites mais populares, o Workana.com (Figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 05) que possui cerca de 24 milhões de usuários cadastros no mundo e mais de 10 milhões de _jobs_ postados.
+Existem dezenas de sites para cadastro de _freelancers_. Serão apresentados dois dos sites mais populares, o Workana.com (Figura 04) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 05) que possui cerca de 24 milhões de usuários cadastros no mundo e mais de 10 milhões de _jobs_ postados.
 
 O site Workana (Figura 04) possibilita procurar vagas ou criar projetos, na hora da criação do projeto ele pressupõe algum conhecimento do usuário, não havendo consultoria para clientes leigos. Existem muitos recursos que exigem pagamento para serem liberados, inclusive pagamento para destacar usuários. Existem filtros de pesquisa, mas eles poderiam ser mais detalhados. E no perfil do freelancer não aparecem muitas opções de cadastro. Como cliente, no perfil, não é possível identificar o tipo de empresa, nem possui um perfil detalhado de cliente.
 ![logo](http://i.imgur.com/OrHMSLU.jpg)
@@ -213,7 +213,7 @@ Legenda:
 * V : Concluído 
 
 ### **6. Conclusões**
-Com o estudo do tema  do TCC, conheci e entendi um pouco desse mercado de agências, produtoras e empresas de consultoria, ao conversar com muitas pessoas da área entendi as vantagens e desvantagens desses sistemas, e pude modelar o projeto para atender as necessidades dessas empresas e também dos _freelancers_ que são extremamente importantes nesse meio. Sobre o desenvolvimento do projeto, escolhi o Laravel como tecnologia principal por ser atualmente o mais utilizado no mercado e também por todas as facilidades que ele cria ao se programar, apesar que o _framework_ abstrai muito a programação, ele demanda muito estudo e empenho para não só criar um sistema, mas para criar o sistema da melhor forma possível. Os próximos passos são continuar estudando as tecnologias, implementando a aplicação, otimizando o código da melhor forma possível e incrementando a wiki conforme as necessidades que forem surgindo para o projeto.
+Ao longo do desenvolvimento dessa primeira etapa do projeto foi possível conhecer e compreender um pouco desse mercado de agências, produtoras e empresas de consultoria, ao conversar com muitas pessoas da área percebeu-se as vantagens e desvantagens desses sistemas, e pode-se modelar o projeto para atender as necessidades dessas empresas e também dos _freelancers_ que são extremamente importantes nesse meio. Sobre o desenvolvimento do projeto, foi escolhido o Laravel como tecnologia principal por ser atualmente o mais utilizado no mercado e também por todas as facilidades que ele cria ao se programar, apesar que o _framework_ abstrai muito a programação, ele demanda muito estudo e empenho para não só criar um sistema, mas para criar o sistema da melhor forma possível. Os próximos passos são continuar estudando as tecnologias, implementando a aplicação, otimizando o código da melhor forma possível e incrementando a wiki conforme as necessidades que forem surgindo para o projeto.
 
 ### **7. Referências** 
 
