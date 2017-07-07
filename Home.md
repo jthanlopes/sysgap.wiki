@@ -24,7 +24,7 @@ Para alcançar o objetivo geral do trabalho, os seguintes objetivos específicos
 * Desenvolver requisitos funcionais e não funcionais;
 * Desenvolver diagramas e _wireframes_ da aplicação;
 * Desenvolver o relatório da aplicação.
-* Implementar o CRUD do sistema;
+* Implementar o CRUD (Create, Read, Update e Delete) do sistema;
 * Implementar todas as funcionalidades da aplicação.
 * Criar e realizar rotina de testes.
 * Manter a wiki atualizada.
