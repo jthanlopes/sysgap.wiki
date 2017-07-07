@@ -103,7 +103,7 @@ O projeto possui os seguintes requisitos não funcionais:
 #### **3.3 Tecnologias**
 A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
 
-**3.3.1 Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (Figura 03) que é uma ferramenta gráfica para controle de versão com o Git.
+**3.3.1 Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto, utilizado para gerenciar desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (Figura 03) que é uma ferramenta gráfica para controle de versão com o Git.
 
 ![logo](http://i.imgur.com/4PyYp1J.png)
 Figura 03: Tela do SmartGit
@@ -138,11 +138,11 @@ Na Figura 08 serão apresentados os casos de uso do usuário empresa (agências,
 ![logo](http://i.imgur.com/f9hCp7Q.jpg?1)
 Figura 08: Casos de uso da empresa
 
-Na Figura 09 serão apresentados os casos de uso do usuário freelancer, o usuário freelancer também precisa confirmar o e-mail após o cadastro, pode gerenciar sua página de perfil, colocando conhecimentos, experiências e postando notícias e eventos, ao término de um _job_ ele deve avaliar a agência ou produtora, e receber pelo _job_, também sendo necessário logar na conta do PagSeguro, além disso, ele pode criar e gerenciar grupos de _freelancer_ para _jobs_ maiores.
+Na Figura 09 são apresentados os casos de uso do usuário freelancer, o usuário freelancer também precisa confirmar o e-mail após o cadastro, pode gerenciar sua página de perfil, colocando conhecimentos, experiências e postando notícias e eventos, ao término de um _job_ ele deve avaliar a agência ou produtora, e receber pelo _job_, também sendo necessário logar na conta do PagSeguro, além disso, ele pode criar e gerenciar grupos de _freelancer_ para _jobs_ maiores.
 ![logo](http://i.imgur.com/0KmKrAo.jpg?1)
 Figura 09: Casos de uso do freelancer
 
-Na Figura 10 serão apresentados os casos de uso do usuário administrador. Existe um administrador principal para cadastrar outros administradores, os administradores podem fazer o cadastro de conhecimentos e de conteúdos, analisar denúncias de usuários, podendo responder ao usuários denunciante e/ou bloquear o usuário denunciado, podendo também gerar e visualizar gráficos e relatórios.
+Na Figura 10 são apresentados os casos de uso do usuário administrador. Existe um administrador principal para cadastrar outros administradores, os administradores podem fazer o cadastro de conhecimentos e de conteúdos, analisar denúncias de usuários, podendo responder ao usuários denunciante e/ou bloquear o usuário denunciado, podendo também gerar e visualizar gráficos e relatórios.
 ![logo](http://i.imgur.com/wlI0R8S.jpg?1)
 Figura 10: Casos de uso do administrador
 
