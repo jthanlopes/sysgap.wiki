@@ -217,21 +217,24 @@ Ao longo do desenvolvimento dessa primeira etapa do projeto foi possível conhec
 
 ### **7. Referências** 
 
-Laravel Documentation (2017). Disponível em: <https://laravel.com/docs/5.4/installation>. Acesso em 03 de março de 2017.
+Laravel _Documentation_ (2017). Disponível em: <https://laravel.com/docs/5.4/installation>. Acesso em 03 de março de 2017.
 
 Laravel 5.4 (2017). Disponível em: <https://laracasts.com/series/laravel-from-scratch-2017>. Acesso em 06 de março de 2017.
 
-Estudo aborda o mercado nacional do freelancer (2016). Disponível em: <http://blog.prolancer.com.br/estudo-aborda-mercado-nacional-freelancer/>. Acesso em 12 de junho de 2017.
+Estudo aborda o mercado nacional do _freelancer_ (2016). Disponível em: <http://blog.prolancer.com.br/estudo-aborda-mercado-nacional-freelancer/>. Acesso em 12 de junho de 2017.
 
-Freelancer é tendência no mercado mundial (2017). Disponível em: <https://corporate.canaltech.com.br/noticia/carreira/freelancer-e-tendencia-no-mercado-mundial-93832/>. Acesso em 12 de junho de 2017.
+_Freelancer_ é tendência no mercado mundial (2017). Disponível em: <https://corporate.canaltech.com.br/noticia/carreira/freelancer-e-tendencia-no-mercado-mundial-93832/>. Acesso em 12 de junho de 2017.
 
-Pesquisa sobre o freelancer brasileiro (2015). Disponível em: <http://tutano.trampos.co/5822-freelancer-brasileiro-2015/>. Acesso em 13 de junho de 2017.
+Pesquisa sobre o _freelancer_ brasileiro (2015). Disponível em: <http://tutano.trampos.co/5822-freelancer-brasileiro-2015/>. Acesso em 13 de junho de 2017.
 
-Pesquisa sobre o perfil do freelancer no Brasil (2017). Disponível em: <http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/>. Acesso em 18 de junho de 2017.
+Pesquisa sobre o perfil do _freelancer_ no Brasil (2017). Disponível em: <http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/>. Acesso em 18 de junho de 2017.
 
 Agência ou Produtora? Há espaço para todos (2012). Disponível em: <http://www.abradi.com.br/artigo-fabiano-dagostinho-agencia-ou-produtora-ha-espaco-para-todos/>. Acesso em 02 de julho de 2017.
 
 Marcas dispensam agências e vão direto a produtoras (2016). Disponível em: <http://economia.estadao.com.br/noticias/geral,marcas-dispensam-agencias-e-vao-direto-a-produtoras,10000006692>. Acesso em 02 de julho de 2017.
+
+_About_ MariaDB (2017). Disponível em: <https://mariadb.org/about/>. Acesso em 03 de julho de 2017.
+
 
 
 
