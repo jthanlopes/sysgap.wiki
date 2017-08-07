@@ -170,13 +170,6 @@ A Figura 14 é o formulário de registro de novos administradores, destaque para
 Figura 14: Registro de administradores
 
 ### **4. Considerações da banca**
-A seguir serão apresentadas as sugestões da banca anterior.
-
-Me. Angelo Gonçalves da Luz
-<br/>Documentar sistemas similares.
-
-Gladimir Ceroni Catarino
-<br/>Correção no diagrama E-R.
 
 ### **5. Cronograma**
 A seguir será apresentado o cronograma do projeto.
@@ -217,7 +210,7 @@ Ao longo do desenvolvimento dessa primeira etapa do projeto foi possível conhec
 
 ### **7. Referências** 
 
-Laravel _Documentation_ (2017). Disponível em: <https://laravel.com/docs/5.4/installation>. Acesso em 03 de março de 2017.
+Laravel _documentation_ (2017). Disponível em: <https://laravel.com/docs/5.4/installation>. Acesso em 03 de março de 2017.
 
 Laravel 5.4 (2017). Disponível em: <https://laracasts.com/series/laravel-from-scratch-2017>. Acesso em 06 de março de 2017.
 
@@ -229,7 +222,7 @@ Pesquisa sobre o _freelancer_ brasileiro (2015). Disponível em: <http://tutano.
 
 Pesquisa sobre o perfil do _freelancer_ no Brasil (2017). Disponível em: <http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/>. Acesso em 18 de junho de 2017.
 
-Agência ou Produtora? Há espaço para todos (2012). Disponível em: <http://www.abradi.com.br/artigo-fabiano-dagostinho-agencia-ou-produtora-ha-espaco-para-todos/>. Acesso em 02 de julho de 2017.
+Agência ou produtora? Há espaço para todos (2012). Disponível em: <http://www.abradi.com.br/artigo-fabiano-dagostinho-agencia-ou-produtora-ha-espaco-para-todos/>. Acesso em 02 de julho de 2017.
 
 Marcas dispensam agências e vão direto a produtoras (2016). Disponível em: <http://economia.estadao.com.br/noticias/geral,marcas-dispensam-agencias-e-vao-direto-a-produtoras,10000006692>. Acesso em 02 de julho de 2017.
 
