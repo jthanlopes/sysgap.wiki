@@ -111,7 +111,9 @@ Figura 03: Tela do SmartGit
 **3.3.2 Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
 <br/><br/>**3.3.3 Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: Bootstrap, HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp (automatizador de tarefas), Bower (gerenciador de componentes que contenham HTML, CSS, JavaScript, fontes ou arquivos de imagem).
 <br/><br/>**3.3.4 Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP. O Composer por padrão não instala as dependências a nível global (mas pode ser instalado também), mas sim a nível de projeto. Como ele é possível procurar, instalar, atualizar e remover pacotes do seu projeto.
-<br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC (_model_, _view_, _controller_).
+<br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC (_model_, _view_, _controller_). A Figura 04 mostra o crescente aumento de interesse pela tecnologia nos últimos doze meses.
+![logo](http://i.imgur.com/f2hlWsx.jpg)
+Figura 04: Google Trends _frameworks_ PHP
 
 #### **3.4 Funcionamento do sistema de avaliação**
 A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
@@ -121,53 +123,53 @@ A aplicação terá um sistema de avaliação do tipo “estrela”, que contar�
 **Avaliação feita pelos _freelancers_:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
 
 #### **3.5 Organograma de ideias**
-Na Figura 06 é feita uma representação das principais ideias do projeto, através de um organograma de ideias.
+Na Figura 05 é feita uma representação das principais ideias do projeto, através de um organograma de ideias.
 ![logo](http://i.imgur.com/IWy8ZSM.jpg)
-Figura 06: Organograma com as principais ideias do projeto
+Figura 05: Organograma com as principais ideias do projeto
 #### **3.6 Diagramas**
-A seguir serão apresentados o diagrama E-R (Figura 07) e os diagramas de casos de uso (Figuras 08, 09 e 10) da aplicação.
+A seguir serão apresentados o diagrama E-R (Figura 06) e os diagramas de casos de uso (Figuras 07, 08 e 09) da aplicação.
 
 ##### **3.6.1 Diagrama E-R da aplicação**
 No diagrama E-R (entidade-relacionamento) temos 3 tabelas de usuários, que são: administrador, _freelancer_ e empresa. O usuário administrador faz o cadastro de notícias, conhecimentos e itens de avaliação. A tabela conhecimento também está ligada a empresa e _freelancer_, caso um desses possua um conhecimento que não esteja disponível, eles poderão cadastrar novos conhecimentos, mas esses conhecimentos só aparecerão para o usuário que cadastrou. A empresa cria um _job_  que pode ter conhecimentos necessários ligados a ele, esse _job_ pode ser atribuído a um ou muitos _freelancers_ ou a um grupo deles. Além destas existem outras 3 tabelas principais: pagamento, mensagem e avaliação, que são responsáveis pela maior parte das funcionalidades do sistema e interação entre os usuários.
 ![logo](http://i.imgur.com/K7KgIqJ.png)
-Figura 07: Diagrama E-R da aplicação
+Figura 06: Diagrama E-R da aplicação
 
 ##### **3.6.2 Diagramas de casos de uso**
 A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
-Na Figura 08 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas), o usuário empresa cria a conta e precisa confirmar o e-mail para logar, pode gerenciar o perfil, pesquisar por usuários, visualizar perfis, criar, editar e finalizar os _jobs_, fazendo o pagamento (precisa logar no PagSeguro) e avaliação dos usuários envolvidos. 
+Na Figura 07 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas), o usuário empresa cria a conta e precisa confirmar o e-mail para logar, pode gerenciar o perfil, pesquisar por usuários, visualizar perfis, criar, editar e finalizar os _jobs_, fazendo o pagamento (precisa logar no PagSeguro) e avaliação dos usuários envolvidos. 
 ![logo](http://i.imgur.com/f9hCp7Q.jpg?1)
-Figura 08: Casos de uso da empresa
+Figura 07: Casos de uso da empresa
 
-Na Figura 09 são apresentados os casos de uso do usuário freelancer, o usuário freelancer também precisa confirmar o e-mail após o cadastro, pode gerenciar sua página de perfil, colocando conhecimentos, experiências e postando notícias e eventos, ao término de um _job_ ele deve avaliar a agência ou produtora, e receber pelo _job_, também sendo necessário logar na conta do PagSeguro, além disso, ele pode criar e gerenciar grupos de _freelancer_ para _jobs_ maiores.
+Na Figura 08 são apresentados os casos de uso do usuário freelancer, o usuário freelancer também precisa confirmar o e-mail após o cadastro, pode gerenciar sua página de perfil, colocando conhecimentos, experiências e postando notícias e eventos, ao término de um _job_ ele deve avaliar a agência ou produtora, e receber pelo _job_, também sendo necessário logar na conta do PagSeguro, além disso, ele pode criar e gerenciar grupos de _freelancer_ para _jobs_ maiores.
 ![logo](http://i.imgur.com/0KmKrAo.jpg?1)
-Figura 09: Casos de uso do freelancer
+Figura 08: Casos de uso do freelancer
 
-Na Figura 10 são apresentados os casos de uso do usuário administrador. Existe um administrador principal para cadastrar outros administradores, os administradores podem fazer o cadastro de conhecimentos e de conteúdos, analisar denúncias de usuários, podendo responder ao usuários denunciante e/ou bloquear o usuário denunciado, podendo também gerar e visualizar gráficos e relatórios.
+Na Figura 09 são apresentados os casos de uso do usuário administrador. Existe um administrador principal para cadastrar outros administradores, os administradores podem fazer o cadastro de conhecimentos e de conteúdos, analisar denúncias de usuários, podendo responder ao usuários denunciante e/ou bloquear o usuário denunciado, podendo também gerar e visualizar gráficos e relatórios.
 ![logo](http://i.imgur.com/wlI0R8S.jpg?1)
-Figura 10: Casos de uso do administrador
+Figura 09: Casos de uso do administrador
 
 #### **3.7 Telas do sistema**
 A seguir serão apresentadas algumas telas do sistema.
 
-A Figura 11 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
+A Figura 10 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
 
 ![logo](http://i.imgur.com/vCGWwqh.jpg)
-Figura 11: _Dashboard_ do administrador
+Figura 10: _Dashboard_ do administrador
 
-A Figura 12 é a listagem dos administradores, existe um botão superior para adicionar um novo administrador, no conteúdo central da página ficam os dados dos administradores, um campo de pesquisa de administradores (pesquisa feita pelo nome), ver lista dos inativos, também existe a opção de editar o perfil (somente para o administrador logado), para os outros administradores só é possível fazer a exclusão lógica.
+A Figura 11 é a listagem dos administradores, existe um botão superior para adicionar um novo administrador, no conteúdo central da página ficam os dados dos administradores, um campo de pesquisa de administradores (pesquisa feita pelo nome), ver lista dos inativos, também existe a opção de editar o perfil (somente para o administrador logado), para os outros administradores só é possível fazer a exclusão lógica.
 
 ![logo](http://i.imgur.com/y1DBA0o.jpg)
-Figura 12: Lista de administradores ativos
+Figura 11: Lista de administradores ativos
 
-A Figura 13 mostra a listagem dos administradores inativos, nessa tela também é possível adicionar uma novo administrador, pode-se editar o perfil de um administrador inativo, e pode-se também ativar um usuário. E também existe um campo de pesquisa, que irá procurar pelo nome dos administradores inativos.
+A Figura 12 mostra a listagem dos administradores inativos, nessa tela também é possível adicionar uma novo administrador, pode-se editar o perfil de um administrador inativo, e pode-se também ativar um usuário. E também existe um campo de pesquisa, que irá procurar pelo nome dos administradores inativos.
 
 ![logo](http://i.imgur.com/M0x6h2V.jpg)
-Figura 13: Lista de administradores inativos
+Figura 12: Lista de administradores inativos
 
-A Figura 14 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
+A Figura 13 é o formulário de registro de novos administradores, destaque para a confirmação de senha e o campo de imagens, que exibe a imagem antes de fazer o _submit_. Após salvar ele direciona para a listagem de usuários ativos.
 
 ![logo](http://i.imgur.com/qqjb5AX.jpg)
-Figura 14: Registro de administradores
+Figura 13: Registro de administradores
 
 ### **4. Considerações da banca**
 
