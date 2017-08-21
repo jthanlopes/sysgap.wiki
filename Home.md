@@ -49,7 +49,7 @@ Figura 01: Perfil do _freelancer_(Fonte: http://aparelhoeletrico.com/geral/infog
 
 A Figura 02 mostra a porcentagem desses profissionais por estado, sendo a maior concentração no estado de São Paulo, seguido do Rio Grande do Sul e Rio de Janeiro, estando o maior público concentrado nas capitais dos estados.
 ![logo](http://i.imgur.com/G3JMQ1i.jpg)<br>
-Figura 02: Porcentagem de _freelancers_ por estado(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
+Figura 02: Porcentagem de _freelancers_ por estado (Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
 #### **2.1 Sistemas similares**
 Existem dezenas de sites para cadastro de _freelancers_. Serão apresentados dois dos sites mais populares, o Workana.com (Figura 03) que conta com cerca de meio milhão de profissionais independentes e o Freelancer.com (Figura 04) que possui cerca de 24 milhões de usuários cadastros no mundo e mais de 10 milhões de _jobs_ postados.
@@ -114,7 +114,7 @@ Figura 05: Tela do SmartGit
 <br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC (_model_, _view_, _controller_). A Figura 06 mostra o crescente aumento de interesse pelo Laravel nos últimos doze meses.
 
 ![logo](http://i.imgur.com/f2hlWsx.jpg)
-Figura 06: Google Trends _frameworks_ PHP
+Figura 06: Google Trends _frameworks_ PHP (Link: https://trends.google.com.br/trends/explore?q=laravel,CodeIgniter,symfony,cakephp,Zend)
 
 #### **3.4 Funcionamento do sistema de avaliação**
 A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
