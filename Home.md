@@ -24,7 +24,7 @@ Para alcançar o objetivo geral do trabalho, os seguintes objetivos específicos
 * Desenvolver requisitos funcionais e não funcionais;
 * Desenvolver diagramas e _wireframes_ da aplicação;
 * Desenvolver o relatório da aplicação.
-* Implementar o CRUD (Create, Read, Update e Delete) do sistema;
+* Implementar o CRUD (_create_, _read_, _update _e _delete_) do sistema;
 * Implementar todas as funcionalidades da aplicação.
 * Criar e realizar rotina de testes.
 * Manter a wiki atualizada.
@@ -111,7 +111,7 @@ Figura 03: Tela do SmartGit
 **3.3.2 Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
 <br/><br/>**3.3.3 Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: Bootstrap, HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp (automatizador de tarefas), Bower (gerenciador de componentes que contenham HTML, CSS, JavaScript, fontes ou arquivos de imagem).
 <br/><br/>**3.3.4 Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP. O Composer por padrão não instala as dependências a nível global (mas pode ser instalado também), mas sim a nível de projeto. Como ele é possível procurar, instalar, atualizar e remover pacotes do seu projeto.
-<br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC.
+<br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC (_model_, _view_, _controller_).
 
 #### **3.4 Funcionamento do sistema de avaliação**
 A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
