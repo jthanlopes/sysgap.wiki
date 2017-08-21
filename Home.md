@@ -112,6 +112,7 @@ Figura 05: Tela do SmartGit
 <br/><br/>**3.3.3 Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: Bootstrap, HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp (automatizador de tarefas), Bower (gerenciador de componentes que contenham HTML, CSS, JavaScript, fontes ou arquivos de imagem).
 <br/><br/>**3.3.4 Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP. O Composer por padrão não instala as dependências a nível global (mas pode ser instalado também), mas sim a nível de projeto. Como ele é possível procurar, instalar, atualizar e remover pacotes do seu projeto.
 <br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC (_model_, _view_, _controller_). A Figura 06 mostra o crescente aumento de interesse pelo Laravel nos últimos doze meses.
+
 ![logo](http://i.imgur.com/f2hlWsx.jpg)
 Figura 06: Google Trends _frameworks_ PHP
 
