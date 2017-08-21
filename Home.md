@@ -179,7 +179,7 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
 :---------------------:|:-------:|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
  Elaborar ideias para o projeto                |V|V|V||||||||||
  Definir tecnologias que serão utilizadas      |V|V|V|V|||||||||
- Estudar tecnologias que serão utilizadas      |V|V|V|V|V|V|V|O|X|X||
+ Estudar tecnologias que serão utilizadas      |V|V|V|V|V|V|V|O|X|X|X||
  Estudar sistemas semelhantes                  |V|V|V|V|||||||||
  Construir diagrama E-R                        |||V|V|V||||||||
  Implementar base de dados                     ||||V|V||||||||
