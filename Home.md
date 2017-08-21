@@ -184,7 +184,7 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
  Construir diagrama E-R                        |||V|V|V||||||||
  Implementar base de dados                     ||||V|V||||||||
  Preparar a estrutura de desenvolvimento       |||V|V|||||||||
- Implementar CRUD de administrador             ||||V|V|V|||||||
+ Implementar CRUD de administrador             ||||V|V|V|V|O|||||
  Implementar CRUD de freelancer                |||||V|V|||||||
  Implementar CRUD de agência e produtora       |||||V|V|V|O|||||
  Fazer relatório                               |||||V|V|||||||
