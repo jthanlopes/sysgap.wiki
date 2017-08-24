@@ -101,7 +101,7 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF013] - Utilizar API para pegar informações do endereço do usuário.
 
 #### **3.3 Tecnologias**
-A seguir serão apresentadas as tecnologias que serão utilizadas neste projeto.
+A seguir serão apresentadas as tecnologias utilizadas neste projeto.
 
 **3.3.1 Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto, utilizado para gerenciar desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (Figura 05) que é uma ferramenta gráfica para controle de versão com o Git.
 
