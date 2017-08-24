@@ -45,7 +45,7 @@ As Figuras 01 e 02 apresentam algumas estatísticas levantadas pelo site aparelh
 
 Na Figura 01 podemos ver que a predominância do sexo masculino na profissão, 67,6% são casados e 48,5% estão na faixa etária de 25 a 34 anos.
 ![logo](http://i.imgur.com/RVqZSso.jpg)<br>
-Figura 01: Perfil do _freelancer_(Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
+Figura 01: Perfil do _freelancer_ (Fonte: http://aparelhoeletrico.com/geral/infografico-pesquisa-sobre-o-perfil-do-freelancer-no-brasil-2017/)
 
 A Figura 02 mostra a porcentagem desses profissionais por estado, sendo a maior concentração no estado de São Paulo, seguido do Rio Grande do Sul e Rio de Janeiro, estando o maior público concentrado nas capitais dos estados.
 ![logo](http://i.imgur.com/G3JMQ1i.jpg)<br>
