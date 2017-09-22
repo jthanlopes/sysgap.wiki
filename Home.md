@@ -182,26 +182,26 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
 :---------------------:|:-------:|:---------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
  Elaborar ideias para o projeto                |V|V|V||||||||||
  Definir tecnologias que serão utilizadas      |V|V|V|V|||||||||
- Estudar tecnologias que serão utilizadas      |V|V|V|V|V|V|V|O|X|X|X||
+ Estudar tecnologias que serão utilizadas      |V|V|V|V|V|V|V|V|O|X|X||
  Estudar sistemas semelhantes                  |V|V|V|V|||||||||
  Construir diagrama E-R                        |||V|V|V||||||||
  Implementar base de dados                     ||||V|V||||||||
  Preparar a estrutura de desenvolvimento       |||V|V|||||||||
- Implementar CRUD de administrador             ||||V|V|V|V|O|||||
- Implementar CRUD de freelancer                |||||V|V|||||||
- Implementar CRUD de agência e produtora       |||||V|V|V|O|||||
+ Implementar CRUD de administrador             ||||V|V|V|V||||||
+ Implementar CRUD de freelancer                |||||V|V|V||||||
+ Implementar CRUD de agência e produtora       |||||V|V|V|V|O||||
  Fazer relatório                               |||||V|V|||||||
- Implementar funcionalidades                   |||||||V|O|X|X|X||
- Fazer validações de formulários               |||||||V|O||||| 
- Confirmação de e-mail                         |||||||V|O|||||
- Recuperação de senha                          |||||||V|O|||||
- Página de perfil dos usuários                 ||||||||O|X||||
- Sistema de avaliação                          ||||||||O|X||||
- Troca de mensagens                            ||||||||X|X|X|||
- Sistema de pagamentos                         ||||||||X|X|X|||
+ Implementar funcionalidades                   |||||||V|V|O|X|X||
+ Fazer validações de formulários               ||||||||V|O|||| 
+ Confirmação de e-mail                         |||||||V|V|O||||
+ Recuperação de senha                          |||||||V|V|O||||
+ Página de perfil dos usuários                 ||||||||V|O||||
+ Sistema de avaliação                          ||||||||V|O|X|||
+ Troca de mensagens                            |||||||||V|X|X||
+ Sistema de pagamentos                         |||||||||V|X|X||
  Fazer testes no sistema                       |||||||||||X||
- Fazer artigo                                  ||||||||||X|X||
- Organizar wiki do projeto                     |V|V|V|V|V|V|V|O|X|X|X||
+ Fazer artigo                                  |||||||||O|X|X||
+ Organizar wiki do projeto                     |V|V|V|V|V|V|V|V|O|X|X||
 
 Legenda:
 * X : Em Espera 
