@@ -11,7 +11,7 @@ ______
 
 ### **1. Introdução**
 #### **1.1 Motivação / Justificativa**
-Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias ou para freelancers. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não existem sistemas que cadastrem e gerenciem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outra motivação para a criação desse sistema é o mercado de _freelancers_, que vem crescendo gradativamente no Brasil. A aplicação contará com filtros detalhados de pesquisa, sistema de avaliação diferenciado, perfil gerenciável de usuário. Possibilidade de criar e gerenciar grupos de _freelancers_ e jobs. Rankings por pontuação. Geração de relatórios e gráficos, sistema para pagamentos dos jobs e troca de mensagens entre os usuários. 
+Com a atual expansão do mercado de TI e o lançamento de novas tecnologias para os mais variados sistemas, algumas empresas de grande porte acabam terceirizando alguns serviços para empresas menores especialistas nessas tecnologias ou para freelancers. Após extensa pesquisa de mercado, foram encontrados diversos sistemas de cadastro e busca de _freelancers_, porém não existem sistemas que cadastrem e gerenciem agências e produtoras de conteúdo especializado, o que torna esse sistema uma excelente oportunidade de mercado. Outra motivação para a criação desse sistema é o mercado de _freelancers_, que vem crescendo gradativamente no Brasil.
 
 #### **1.2 Objetivo Geral**
 Implementar uma aplicação web para cadastro e gerenciamento de agências, produtoras, _freelancers_ e _jobs_. 
@@ -61,23 +61,25 @@ Figura 03: Workana (Link: https://www.workana.com/pt)
 ![logo](http://i.imgur.com/uEF8TCb.jpg)
 Figura 04: Freelancer (Link: https://www.freelancer.com/)
 
+A aplicação SysGAP contará com filtros detalhados de pesquisa, sistema de avaliação diferenciado, perfil gerenciável de usuário. Possibilidade de criar e gerenciar grupos de _freelancers_ e jobs. Rankings por pontuação. Geração de relatórios e gráficos, sistema para pagamentos dos jobs e troca de mensagens entre os usuários. Além de uma interface mais limpa e intuitiva.
+
 ### **3. Projeto de Sistema**
 #### **3.1 Requisitos Funcionais**
 O projeto possui os seguintes requisitos funcionais:
-* [RF001] - CRUD de agências;
-* [RF002] - CRUD de produtoras;
-* [RF003] - CRUD de _freelancers_;
-* [RF004] - CRUD de administradores;
-* [RF005] - CRUD de notícias (eventos, palestras, cursos, certificações, marketing de agências ou produtoras);
+* _[RF001]_ - CRUD de agências;
+* _[RF002]_ - CRUD de produtoras;
+* _[RF003]_ - CRUD de _freelancers_;
+* _[RF004]_ - CRUD de administradores;
+* _[RF005]_ - CRUD de notícias (eventos, palestras, cursos, certificações, marketing de agências ou produtoras);
 * [RF006] - Avaliação por categorias e com área descritiva;
 * [RF007] - Avaliação geral automática, média feita a partir de todas as avaliações do usuário;
 * [RF008] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
-* [RF009] - Cadastro de _jobs_;
+* _[RF009]_ - Cadastro de _jobs_;
 * [RF010] - Criação e gerenciamento de equipes de _freelancers_;
 * [RF011] - _Board_ para gerenciar _jobs_;
 * [RF012] - Notificação de novos _jobs_ no perfil;
 * [RF013] - Cadastro de portfólio;
-* [RF014] - Chat e envio de _e-mail_ para tirar dúvidas com o administrador;
+* [RF014] - Envio de mensagem para tirar dúvidas com o administrador;
 * [RF015] - Troca de mensagem em tempo real entre usuários;
 * [RF016] - Sistema de pontuação para gerar os rankings;
 * [RF017] - Sistema para pagamento dos jobs;
@@ -88,17 +90,17 @@ O projeto possui os seguintes requisitos funcionais:
 O projeto possui os seguintes requisitos não funcionais:
 * [RNF001] - Login com redes sociais;
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
-* [RNF003] - O sistema web será desenvolvido com Laravel;
+* _[RNF003]_ - O sistema web será desenvolvido com Laravel;
 * [RNF004] - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
-* [RNF005] - As páginas serão responsivas;
+* _[RNF005]_ - As páginas serão responsivas;
 * [RNF006] - Os formulários serão validados com Vue.js;
-* [RNF007] - Criptografia com Bcrypt;
+* _[RNF007]_ - Criptografia com Bcrypt;
 * [RNF008] - Confirmação de cadastro via _email_;
 * [RNF009] - Recuperação de senha por _email_;
-* [RNF010] - Cada usuário terá sua própria página de perfil para gerenciar;
+* _[RNF010]_ - Cada usuário terá sua própria página de perfil para gerenciar;
 * [RNF011] - Na home deverá ter rankings de _frellancers_, produtoras e agências ordenados por pontuação;
 * [RNF012] - Na home também serão mostrados as notícias cadastradas listadas por cidade;
-* [RNF013] - Utilizar API para pegar informações do endereço do usuário.
+* _[RNF013]_ - Utilizar API para pegar informações do endereço do usuário.
 
 #### **3.3 Tecnologias**
 A seguir serão apresentadas as tecnologias utilizadas neste projeto.
