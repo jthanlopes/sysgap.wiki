@@ -1,4 +1,4 @@
-![logo](http://187.7.106.14:7963/uploads/Gruppelli/engenharia-de-software-iii-roteiros/0cc82b6032/logo.jpg)
+![logo](https://i.imgur.com/RNHf9HD.png)<br>
 
 # **SysGAP**
 ### **Sistema gerenciador de agências, produtoras e _freelancers_**
