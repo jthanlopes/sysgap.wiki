@@ -72,17 +72,17 @@ O projeto possui os seguintes requisitos funcionais:
 * _[RF005]_ - CRUD de notícias (eventos, palestras, cursos, certificações, marketing de agências ou produtoras);
 * [RF006] - Avaliação por categorias e com área descritiva;
 * [RF007] - Avaliação geral automática, média feita a partir de todas as avaliações do usuário;
-* [RF008] - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
+* _[RF008]_ - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
 * _[RF009]_ - Cadastro de _jobs_;
 * [RF010] - Criação e gerenciamento de equipes de _freelancers_;
-* [RF011] - _Board_ para gerenciar _jobs_;
+* _[RF011]_ - _Board_ para gerenciar _jobs_;
 * [RF012] - Notificação de novos _jobs_ no perfil;
 * [RF013] - Cadastro de portfólio;
 * [RF014] - Envio de mensagem para tirar dúvidas com o administrador;
 * [RF015] - Troca de mensagem em tempo real entre usuários;
 * [RF016] - Sistema de pontuação para gerar os rankings;
 * [RF017] - Sistema para pagamento dos jobs;
-* [RF018] - Sistema de relatórios;
+* _[RF018]_ - Sistema de relatórios;
 * [RF019] - Sistema de gráficos.
 
 #### **3.2 Requisitos Não Funcionais**
@@ -94,11 +94,11 @@ O projeto possui os seguintes requisitos não funcionais:
 * _[RNF005]_ - As páginas serão responsivas;
 * [RNF006] - Os formulários serão validados com Vue.js;
 * _[RNF007]_ - Criptografia com Bcrypt;
-* [RNF008] - Confirmação de cadastro via _email_;
+* _[RNF008]_ - Confirmação de cadastro via _email_;
 * [RNF009] - Recuperação de senha por _email_;
 * _[RNF010]_ - Cada usuário terá sua própria página de perfil para gerenciar;
 * [RNF011] - Na home deverá ter rankings de _frellancers_, produtoras e agências ordenados por pontuação;
-* [RNF012] - Na home também serão mostrados as notícias cadastradas listadas por cidade;
+* _[RNF012]_ - Na home também serão mostrados as notícias cadastradas listadas por cidade;
 * _[RNF013]_ - Utilizar API para pegar informações do endereço do usuário.
 
 #### **3.3 Tecnologias**
