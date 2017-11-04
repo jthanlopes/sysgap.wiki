@@ -30,11 +30,6 @@ Para alcançar o objetivo geral do trabalho, os seguintes objetivos específicos
 * Manter a wiki atualizada.
 * Desenvolver o artigo.
 
-#### **1.4 Levantamento dos Requisitos**
-As técnicas usadas no levantamento de requisitos foram:
-* _Brainstorming_;
-* Análise de sistemas existentes.
-
 ### **2. Referencial Teórico**
 O principal diferencial do projeto é o foco que será dado às agências e produtoras, para alguns a principal diferença entre agência e produtora está no fato de fazer ou não mídia (agência). Ou que agência é aquela que pensa fora da caixa, buscando formas inovadoras de alcançar a atenção dos consumidores finais. Segundo Fabiano D'Agostinho (2012), a grande diferença entre agência e produtora está em dizer quem domina a interlocução com o cliente e, mais ainda, quem domina o conhecimento sobre o negócio do cliente/anunciante. Esta é uma tarefa das agências, que também podem, e deveriam, atuar como um hub integrador de todas as produtoras, garantindo consistência e coerência nas entregas. Segundo o texto de Marina Gazzoni (2016), as produtoras estão se tornando mais ativas no mercado, cerca de 70% do faturamento das produtoras ainda são provenientes de agências, mas algumas já atendem clientes diretamente, segundo Rene Sampaio (2016), as produtoras não substituem o papel das agências, mas podem ser mais atuantes do ponto de vista criativo e multiplicar as ideias.
 
@@ -63,7 +58,13 @@ Figura 04: Freelancer (Link: https://www.freelancer.com/)
 A aplicação SysGAP contará com filtros detalhados de pesquisa, sistema de avaliação diferenciado, perfil gerenciável de usuário. Possibilidade de criar e gerenciar grupos de _freelancers_ e jobs. Rankings por pontuação. Geração de relatórios e gráficos, sistema para pagamentos dos jobs e troca de mensagens entre os usuários. Além de uma interface mais limpa e intuitiva.
 
 ### **3. Projeto de Sistema**
-#### **3.1 Requisitos Funcionais**
+
+#### **3.1 Levantamento dos Requisitos**
+As técnicas usadas no levantamento de requisitos foram:
+* _Brainstorming_;
+* Análise de sistemas existentes.
+
+#### **3.2 Requisitos Funcionais**
 O projeto possui os seguintes requisitos funcionais:
 * _[RF001]_ - CRUD de agências;
 * _[RF002]_ - CRUD de produtoras;
@@ -85,7 +86,7 @@ O projeto possui os seguintes requisitos funcionais:
 * _[RF018]_ - Sistema de relatórios;
 * [RF019] - Sistema de gráficos.
 
-#### **3.2 Requisitos Não Funcionais**
+#### **3.3 Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
 * [RNF001] - Login com redes sociais;
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
@@ -101,15 +102,15 @@ O projeto possui os seguintes requisitos não funcionais:
 * _[RNF012]_ - Na home também serão mostrados as notícias cadastradas listadas por cidade;
 * _[RNF013]_ - Utilizar API para pegar informações do endereço do usuário.
 
-#### **3.3 Tecnologias**
+#### **3.4 Tecnologias**
 A seguir serão apresentadas as tecnologias utilizadas neste projeto.
 
-**3.3.1 Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto, utilizado para gerenciar desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (Figura 05) que é uma ferramenta gráfica para controle de versão com o Git.
+**3.4.1 Controle de versão - Git:** É um sistema de controle de versão distribuído gratuito e de código aberto, utilizado para gerenciar desde projetos pequenos a muito grandes, com velocidade e eficiência. Neste projeto esta sendo utilizado o SmartGit (Figura 05) que é uma ferramenta gráfica para controle de versão com o Git.
 
 ![logo](http://i.imgur.com/4PyYp1J.png)
 Figura 05: Tela do SmartGit
 <br/><br/>
-**3.3.2 Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
+**3.4.2 Banco de dados - MariaDB:** Banco de dados criado a partir de um _fork_ do MySQL, é considerado um dos bancos mais populares do mundo, ele foi criado para garantir que o código permanecesse aberto, assim que a Oracle comprou o MySQL. Algumas empresas que utilizam MariaDB: Wikipedia, WordPress e Google.
 <br/><br/>**3.3.3 Cliente - VueJS:** É uma biblioteca JavaScript para o desenvolvimento de componentes reativos para interfaces _web_ modernas. Outras tecnologias no lado cliente que serão utilizadas, são: Bootstrap, HTML5, CSS3, Sass (pré-processdor CSS), JavaScript, Jquery, Gulp (automatizador de tarefas), Bower (gerenciador de componentes que contenham HTML, CSS, JavaScript, fontes ou arquivos de imagem). O _template_ AdminLTE (https://adminlte.io/) será utilizado para o _front_ do administrador. Para o _front_ do cliente serão utilizados _templates_ do w3.CSS (https://www.w3schools.com/w3css/default.asp).
 <br/><br/>**3.3.4 Gerenciador de dependências - Composer:** É uma ferramenta para gerenciamento de dependências para o PHP. O Composer por padrão não instala as dependências a nível global (mas pode ser instalado também), mas sim a nível de projeto. Como ele é possível procurar, instalar, atualizar e remover pacotes do seu projeto.
 <br/><br/>**3.3.5 Servidor - Laravel 5.4:** _Framework_ PHP _open-source_ utilizado para o desenvolvimento de sistemas _web_ que utilizam o padrão MVC (_model_, _view_, _controller_). A Figura 06 mostra o crescente aumento de interesse pelo Laravel nos últimos doze meses.
@@ -117,26 +118,27 @@ Figura 05: Tela do SmartGit
 ![logo](http://i.imgur.com/f2hlWsx.jpg)
 Figura 06: Google Trends _frameworks_ PHP (Link: https://trends.google.com.br/trends/explore?q=laravel,CodeIgniter,symfony,cakephp,Zend)
 
-#### **3.4 Funcionamento do sistema de avaliação**
+#### **3.5 Funcionamento do sistema de avaliação**
 A aplicação terá um sistema de avaliação do tipo “estrela”, que contará com vários pontos de avaliação e uma área descritiva.
 
 **Avaliação feita pelas agências e produtoras:** pontualidade, conhecimentos, trabalho em equipe, você recomendaria esse freela?
 
 **Avaliação feita pelos _freelancers_:** Remuneração e benefícios, ambiente de trabalho, oportunidade de crescimento, você recomendaria essa agência ou produtora?
 
-#### **3.5 Organograma de ideias**
+#### **3.6 Organograma de ideias**
 Na Figura 07 é feita uma representação das principais ideias do projeto, através de um organograma de ideias.
 ![logo](http://i.imgur.com/IWy8ZSM.jpg)
 Figura 07: Organograma com as principais ideias do projeto
-#### **3.6 Diagramas**
+
+#### **3.7 Diagramas**
 A seguir serão apresentados o diagrama E-R (Figura 08) e os diagramas de casos de uso (Figuras 09, 10 e 11) da aplicação.
 
-##### **3.6.1 Diagrama E-R da aplicação**
+##### **3.7.1 Diagrama E-R da aplicação**
 No diagrama E-R (entidade-relacionamento) temos 3 tabelas de usuários, que são: administrador, _freelancer_ e empresa. O usuário administrador faz o cadastro de notícias, conhecimentos e itens de avaliação. A tabela conhecimento também está ligada a empresa e _freelancer_, caso um desses possua um conhecimento que não esteja disponível, eles poderão cadastrar novos conhecimentos, mas esses conhecimentos só aparecerão para o usuário que cadastrou. A empresa cria um _job_  que pode ter conhecimentos necessários ligados a ele, esse _job_ pode ser atribuído a um ou muitos _freelancers_ ou a um grupo deles. Além destas existem outras 3 tabelas principais: pagamento, mensagem e avaliação, que são responsáveis pela maior parte das funcionalidades do sistema e interação entre os usuários.
 ![logo](https://i.imgur.com/5bdzr4o.png)
 Figura 08: Diagrama E-R da aplicação
 
-##### **3.6.2 Diagramas de casos de uso**
+##### **3.7.2 Diagramas de casos de uso**
 A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
 Na Figura 09 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas), o usuário empresa cria a conta e precisa confirmar o e-mail para logar, pode gerenciar o perfil, pesquisar por usuários, visualizar perfis, criar, editar e finalizar os _jobs_, fazendo o pagamento (precisa logar no PagSeguro) e avaliação dos usuários envolvidos. 
 ![logo](http://i.imgur.com/f9hCp7Q.jpg?1)
@@ -150,7 +152,7 @@ Na Figura 11 são apresentados os casos de uso do usuário administrador. Existe
 ![logo](http://i.imgur.com/wlI0R8S.jpg?1)
 Figura 11: Casos de uso do administrador
 
-#### **3.7 Telas do sistema**
+#### **3.8 Telas do sistema**
 A seguir serão apresentadas algumas telas do sistema.
 
 A Figura 12 é a tela principal do administrador, ela é carregada logo após o login. Possui o menu superior com opções de editar o perfil e fazer logout, e o menu lateral, com as opções de fazer os cadastros, ver registros de usuários, visualizar gráficos, visualizar e gerar relatórios, responder as mensagens dos usuários e ver a documentação da aplicação.
