@@ -95,7 +95,7 @@ O projeto possui os seguintes requisitos não funcionais:
 * _[RNF003]_ - O sistema web será desenvolvido com Laravel;
 * [RNF004] - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
 * _[RNF005]_ - As páginas serão responsivas;
-* [RNF006] - Os formulários serão validados com Vue.js;
+* [RNF006] - Os formulários serão validados com HTML5 e Laravel;
 * _[RNF007]_ - Criptografia com Bcrypt;
 * _[RNF008]_ - Confirmação de cadastro via _email_;
 * [RNF009] - Recuperação de senha por _email_;
