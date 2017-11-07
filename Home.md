@@ -77,9 +77,9 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF007] - Avaliação geral automática, média feita a partir de todas as avaliações do usuário;
 * _[RF008]_ - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
 * _[RF009]_ - Cadastro de _jobs_;
-* [RF010] - Criação e gerenciamento de equipes de _freelancers_;
+* _[RF010]_ - Criação e gerenciamento de equipes de _freelancers_;
 * _[RF011]_ - _Board_ para gerenciar _jobs_;
-* [RF012] - Notificação de novos _jobs_ no perfil;
+* _[RF012]_ - Notificação de novos projetos no perfil;
 * [RF013] - Cadastro de portfólio;
 * [RF014] - Envio de mensagem para tirar dúvidas com o administrador;
 * [RF015] - Troca de mensagem em tempo real entre usuários;
