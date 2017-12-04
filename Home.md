@@ -143,15 +143,15 @@ Figura 08: Diagrama E-R da aplicação
 ##### **3.7.2 Diagramas de casos de uso**
 A seguir serão apresentados os diagramas de casos de uso desta aplicação. <br/><br/>
 Na Figura 09 serão apresentados os casos de uso do usuário empresa (agências, produtoras ou outras empresas), o usuário empresa cria a conta e precisa confirmar o e-mail para logar, pode gerenciar o perfil, pesquisar por usuários, visualizar perfis, criar, editar e finalizar os _jobs_, fazendo o pagamento (precisa logar no PagSeguro) e avaliação dos usuários envolvidos. 
-![logo](http://i.imgur.com/f9hCp7Q.jpg?1)
+![logo](https://i.imgur.com/SNhyrHq.jpg)
 Figura 09: Casos de uso da empresa
 
 Na Figura 10 são apresentados os casos de uso do usuário freelancer, o usuário freelancer também precisa confirmar o e-mail após o cadastro, pode gerenciar sua página de perfil, colocando conhecimentos, experiências e postando notícias e eventos, ao término de um _job_ ele deve avaliar a agência ou produtora, e receber pelo _job_, também sendo necessário logar na conta do PagSeguro, além disso, ele pode criar e gerenciar grupos de _freelancer_ para _jobs_ maiores.
-![logo](http://i.imgur.com/0KmKrAo.jpg?1)
+![logo](https://i.imgur.com/I58Sr33.jpg)
 Figura 10: Casos de uso do freelancer
 
 Na Figura 11 são apresentados os casos de uso do usuário administrador. Existe um administrador principal para cadastrar outros administradores, os administradores podem fazer o cadastro de conhecimentos e de conteúdos, analisar denúncias de usuários, podendo responder ao usuários denunciante e/ou bloquear o usuário denunciado, podendo também gerar e visualizar gráficos e relatórios.
-![logo](http://i.imgur.com/wlI0R8S.jpg?1)
+![logo](https://i.imgur.com/HabKut3.jpg)
 Figura 11: Casos de uso do administrador
 
 #### **3.8 Telas do sistema**
