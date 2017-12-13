@@ -137,7 +137,7 @@ A seguir serão apresentados o diagrama E-R (Figura 08) e os diagramas de casos 
 
 ##### **3.7.1 Diagrama E-R da aplicação**
 No diagrama E-R (entidade-relacionamento) temos 3 tabelas de usuários, que são: administrador, _freelancer_ e empresa. O usuário administrador faz o cadastro de notícias, conhecimentos e itens de avaliação. A tabela conhecimento também está ligada a empresa e _freelancer_, caso um desses possua um conhecimento que não esteja disponível, eles poderão cadastrar novos conhecimentos, mas esses conhecimentos só aparecerão para o usuário que cadastrou. A empresa cria um _job_  que pode ter conhecimentos necessários ligados a ele, esse _job_ pode ser atribuído a um ou muitos _freelancers_ ou a um grupo deles. Além destas existem outras 3 tabelas principais: pagamento, mensagem e avaliação, que são responsáveis pela maior parte das funcionalidades do sistema e interação entre os usuários.
-![logo](https://i.imgur.com/5bdzr4o.png)
+![logo](https://i.imgur.com/UMTzGog.png)
 Figura 08: Diagrama E-R da aplicação
 
 ##### **3.7.2 Diagramas de casos de uso**
