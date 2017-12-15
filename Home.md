@@ -73,36 +73,35 @@ O projeto possui os seguintes requisitos funcionais:
 * _[RF003]_ - CRUD de _freelancers_;
 * _[RF004]_ - CRUD de administradores;
 * _[RF005]_ - CRUD de notícias (eventos, palestras, cursos, certificações, marketing de agências ou produtoras);
-* [RF006] - Avaliação por categorias e com área descritiva;
-* [RF007] - Avaliação geral automática, média feita a partir de todas as avaliações do usuário;
+* _[RF006]_ - Avaliação por categorias e com área descritiva;
+* _[RF007]_ - Avaliação geral automática, média feita a partir de todas as avaliações do usuário;
 * _[RF008]_ - Filtros de pesquisa, exemplos: categoria, subcategoria, estado, nota, cnpj, _freelancer_ ou produtora, recomendações, tecnologia específica.
 * _[RF009]_ - Cadastro de _jobs_;
 * _[RF010]_ - Criação e gerenciamento de equipes de _freelancers_;
 * _[RF011]_ - _Board_ para gerenciar _jobs_;
 * _[RF012]_ - Notificação de novos projetos no perfil;
-* [RF013] - Cadastro de portfólio;
-* [RF014] - Envio de mensagem para tirar dúvidas com o administrador;
+* _[RF013]_ - Cadastro de portfólio;
+* _[RF014]_ - Envio de mensagem para tirar dúvidas com o administrador;
 * [RF015] - Troca de mensagem em tempo real entre usuários;
-* [RF016] - Sistema de pontuação para gerar os rankings;
+* _[RF016]_ - Sistema de pontuação para gerar os rankings;
 * [RF017] - Sistema para pagamento dos jobs;
 * _[RF018]_ - Sistema de relatórios;
-* [RF019] - Sistema de gráficos.
+* _[RF019]_ - Sistema de gráficos.
 
 #### **3.3 Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
 * [RNF001] - Login com redes sociais;
 * [RNF002] - A avaliação simplificada será do tipo “estrela”;
 * _[RNF003]_ - O sistema web será desenvolvido com Laravel;
-* [RNF004] - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
+* _[RNF004]_ - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
 * _[RNF005]_ - As páginas serão responsivas;
-* [RNF006] - Os formulários serão validados com HTML5 e Laravel;
+* _[RNF006]_ - Os formulários serão validados com HTML5 e Laravel;
 * _[RNF007]_ - Criptografia com Bcrypt;
 * _[RNF008]_ - Confirmação de cadastro via _email_;
-* [RNF009] - Recuperação de senha por _email_;
+* _[RNF009]_ - Recuperação de senha por _email_;
 * _[RNF010]_ - Cada usuário terá sua própria página de perfil para gerenciar;
-* [RNF011] - Na home deverá ter rankings de _frellancers_, produtoras e agências ordenados por pontuação;
-* _[RNF012]_ - Na home também serão mostrados as notícias cadastradas listadas por cidade;
-* _[RNF013]_ - Utilizar API para pegar informações do endereço do usuário.
+* _[RNF011]_ - Na home também serão mostrados as notícias cadastradas listadas por cidade;
+* _[RNF012]_ - Utilizar API para pegar informações do endereço do usuário.
 
 #### **3.4 Tecnologias**
 A seguir serão apresentadas as tecnologias utilizadas neste projeto.
@@ -196,17 +195,16 @@ Atividades           |Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez|
  Implementar CRUD de freelancer                |||||V|V|V||||||
  Implementar CRUD de agência e produtora       |||||V|V|V|V|V||||
  Fazer relatório                               |||||V|V|||||||
- Implementar funcionalidades                   |||||||V|V|V|V|O||
+ Implementar funcionalidades                   |||||||V|V|V|V|V||
  Fazer validações de formulários               |||||||||V|V|O||
  Confirmação de e-mail                         |||||||V|V|V||||
- Recuperação de senha                          |||||||||V|V|O||
+ Recuperação de senha                          |||||||||V|V|V||
  Página de perfil dos usuários                 ||||||||V|V||||
- Sistema de avaliação                          ||||||||||V|O||
- Troca de mensagens                            |||||||||V|V|O||
- Sistema de pagamentos                         ||||||||||V|O||
+ Sistema de avaliação                          ||||||||||V|V||
+ Envio de mensagens                            |||||||||V|V|V||
  Fazer testes no sistema                       |||||||||||V||
- Fazer artigo                                  |||||||||V|V|O||
- Organizar wiki do projeto                     |V|V|V|V|V|V|V|V|V|V|O||
+ Fazer artigo                                  |||||||||V|V|V||
+ Organizar wiki do projeto                     |V|V|V|V|V|V|V|V|V|V|V||
 
 Legenda:
 * X : Em Espera 
