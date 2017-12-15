@@ -82,9 +82,9 @@ O projeto possui os seguintes requisitos funcionais:
 * _[RF012]_ - Notificação de novos projetos no perfil;
 * _[RF013]_ - Cadastro de portfólio;
 * _[RF014]_ - Envio de mensagem para tirar dúvidas com o administrador;
-* [RF015] - Troca de mensagem em tempo real entre usuários;
+* [RF015] - Troca de mensagem em tempo real entre usuários (sistema para comentários nos jobs);
 * _[RF016]_ - Sistema de pontuação para gerar os rankings;
-* [RF017] - Sistema para pagamento dos jobs;
+* [RF017] - Sistema para pagamento dos _jobs_ (projetos futuros);
 * _[RF018]_ - Sistema de relatórios;
 * _[RF019]_ - Sistema de gráficos.
 
