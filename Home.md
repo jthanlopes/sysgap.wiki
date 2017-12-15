@@ -90,8 +90,8 @@ O projeto possui os seguintes requisitos funcionais:
 
 #### **3.3 Requisitos Não Funcionais**
 O projeto possui os seguintes requisitos não funcionais:
-* [RNF001] - Login com redes sociais;
-* [RNF002] - A avaliação simplificada será do tipo “estrela”;
+* [RNF001] - Login com redes sociais (projetos futuros);
+* [RNF002] - A avaliação simplificada será do tipo “estrela” (projetos futuros);
 * _[RNF003]_ - O sistema web será desenvolvido com Laravel;
 * _[RNF004]_ - O sistema deve classificar os _jobs_ conforme a experiência da produtora ou _freelancer_;
 * _[RNF005]_ - As páginas serão responsivas;
